@@ -1,0 +1,139 @@
+// Phrasal verbs: word order. Same format as the grammar files:
+// «# Group | level», «## Lesson», «> Rule», then
+// «Sentence with ___ | right answer / [another right answer] | wrong | [wrong] | Explanation»
+// and «= Spanish translation» on the next line. These lessons go in Verbs, after the phrasal verbs.
+
+# Where does the object go? | 2
+## Separable verbs with a noun
+> Many phrasal verbs are separable: with a noun as object, it can go after the particle or between the verb and the particle. «Turn off the TV» and «Turn the TV off» are both right.
+Please ___ before you go to bed. | turn off the TV / turn the TV off | turn the off TV | off turn the TV | With a noun, it can go before or after the particle.
+= Por favor, apaga la tele antes de irte a dormir.
+I have to ___ before I go. | take out the rubbish / take the rubbish out | take the out rubbish | out take the rubbish | The noun goes after the particle or between verb and particle, never inside «the rubbish».
+= Tengo que sacar la basura antes de irme.
+She ___ for the party. | put on her red dress / put her red dress on | put her on red dress | on put her red dress | Separable: «put on her dress» or «put her dress on».
+= Se puso su vestido rojo para la fiesta.
+I need to ___ in the dictionary. | look up this word / look this word up | look this up word | up look this word | «Look up» is separable: the noun can go in the middle.
+= Tengo que buscar esta palabra en el diccionario.
+Don't ___ ! It's still useful. | throw away that box / throw that box away | throw that away box | away throw that box | Separable with a noun: both orders work.
+= ¡No tires esa caja! Todavía sirve.
+They ___ until next week. | put off the meeting / put the meeting off | put the off meeting | off put the meeting | «Put off» is separable.
+= Han aplazado la reunión hasta la semana que viene.
+Could you ___? I can't hear it. | turn up the radio / turn the radio up | turn the up radio | up turn the radio | «Turn up» is separable.
+= ¿Puedes subir la radio? No la oigo.
+Please ___ before dinner. | pick up your toys / pick your toys up | pick your up toys | up pick your toys | «Pick up» is separable.
+= Por favor, recoge tus juguetes antes de cenar.
+
+## Separable verbs with a pronoun
+> With a pronoun (it, them, him, her, me, us), the pronoun MUST go between the verb and the particle: «Turn it off», never «Turn off it».
+The TV is too loud. Please ___. | turn it down | turn down it | it turn down | A pronoun always goes in the middle.
+= La tele está muy alta. Bájala, por favor.
+Your bike is in the rain. ___ before it gets wet! | Bring it in | Bring in it | In bring it | Pronoun in the middle: «bring it in».
+= Tu bici está bajo la lluvia. ¡Métela antes de que se moje!
+That's a lovely jacket. Why don't you ___? | try it on | try on it | on try it | Pronoun in the middle: «try it on».
+= Qué chaqueta tan bonita. ¿Por qué no te la pruebas?
+Your clothes are on the floor. ___! | Pick them up | Pick up them | Up pick them | Pronoun in the middle: «pick them up».
+= Tu ropa está en el suelo. ¡Recógela!
+I don't know that word. I'll ___. | look it up | look up it | up look it | Pronoun in the middle: «look it up».
+= No conozco esa palabra. La buscaré.
+He promised to call me, but he ___. | let me down | let down me | me let down | Pronoun in the middle: «let me down».
+= Prometió llamarme, pero me falló.
+Here's your coat. ___, it's cold. | Put it on | Put on it | On put it | Pronoun in the middle: «put it on».
+= Aquí tienes el abrigo. Póntelo, que hace frío.
+The party was great, but we had to ___ because of the neighbours. | turn the music down / turn down the music | turn down it | it turn down | With a noun, both orders; with «it», only «turn it down».
+= La fiesta estuvo genial, pero tuvimos que bajar la música por los vecinos.
+
+## Inseparable verbs
+> Some phrasal verbs never separate: the object, noun or pronoun, always goes after the whole verb. «Look after him», never «Look him after». Others like this: get over, come across, run into, go through, deal with.
+Who will ___ while you're away? | look after the dog | look the dog after | after look the dog | «Look after» is inseparable.
+= ¿Quién cuidará del perro mientras estás fuera?
+She was ill, but she ___ quickly. | got over it | got it over | over got it | «Get over» is inseparable, even with a pronoun.
+= Estuvo enferma, pero se recuperó rápido.
+I ___ in the supermarket yesterday. | ran into Tom | ran Tom into | into ran Tom | «Run into» is inseparable.
+= Ayer me encontré con Tom en el supermercado.
+I ___ in an old drawer. | came across these photos | came these photos across | across came these photos | «Come across» is inseparable.
+= Encontré estas fotos por casualidad en un cajón viejo.
+It's a difficult situation, but we'll ___. | deal with it | deal it with | with deal it | «Deal with» is inseparable.
+= Es una situación difícil, pero nos ocuparemos de ella.
+The police ___ again. | went through the documents | went the documents through | through went the documents | «Go through» is inseparable.
+= La policía volvió a revisar los documentos.
+My grandma ___ when I was little. | looked after me | looked me after | after looked me | Inseparable: the pronoun goes after the whole verb.
+= Mi abuela me cuidaba cuando era pequeño.
+Did you ___ before the exam? | go over your notes | go your notes over | over go your notes | «Go over» (repasar) is inseparable.
+= ¿Repasaste los apuntes antes del examen?
+
+## Three-word phrasal verbs
+> Phrasal verbs with two particles never separate: the object goes at the end. «Put up with it», «Look forward to it», «Get on with her».
+I can't ___ any more. | put up with this noise | put this noise up with | put up this noise with | Three-word verbs never separate.
+= No soporto más este ruido.
+We're really ___. | looking forward to the trip | looking forward the trip to | looking the trip forward to | The object goes after «to».
+= Tenemos muchas ganas de que llegue el viaje.
+Do you ___? | get on with your boss | get your boss on with | get on your boss with | «Get on with» never separates.
+= ¿Te llevas bien con tu jefe?
+I'll never ___. | put up with him | put him up with | put up him with | Even with a pronoun, it goes at the end.
+= Nunca le aguantaré.
+We've ___. Can you buy some? | run out of coffee | run coffee out of | run out coffee of | «Run out of» never separates.
+= Se nos ha acabado el café. ¿Puedes comprar?
+She ___ by text. | broke up with him | broke him up with | broke up him with | «Break up with» never separates.
+= Rompió con él por mensaje.
+I'm ___ – I haven't seen you for ages! | looking forward to it | looking forward it to | looking it forward to | Even with «it», at the end.
+= Tengo muchas ganas, ¡hace siglos que no te veo!
+You have to ___ the rest of the class. | keep up with | keep with up | up keep with | «Keep up with» never separates.
+= Tienes que seguir el ritmo del resto de la clase.
+
+# Same verb, different pattern | 3
+## With or without an object
+> Some phrasal verbs work alone (no object) with one meaning and with an object with another. «They broke up» (rompieron la relación), but «The police broke up the fight / broke it up» (disolvieron la pelea).
+Tom and Anna ___ last year. | broke up | broke them up | broke up them | Without an object: «break up» = end a relationship.
+= Tom y Anna rompieron el año pasado.
+Two boys were fighting, so the teacher ___. | broke it up | broke up it | broke up | With an object, «break up» = stop a fight; the pronoun goes in the middle.
+= Dos chicos se estaban peleando, así que el profesor los separó.
+They were ___ in the back of the car. | making out | making it out | making out it | Without an object: «make out» = kiss passionately.
+= Se estaban enrollando en el asiento de atrás del coche.
+The writing is so small that I can't ___. | make it out | make out it | make out | With an object, «make out» = manage to read or see it.
+= La letra es tan pequeña que no consigo leerla.
+The plane ___ an hour late. | took off | took it off | took off it | Without an object: «take off» = leave the ground.
+= El avión despegó con una hora de retraso.
+It's hot in here. You should ___. | take your jumper off / take off your jumper | take off it | take your off jumper | With an object, «take off» = remove clothes; separable.
+= Hace calor aquí. Deberías quitarte el jersey.
+He ___ two hours late to the party. | turned up | turned it up | turned up it | Without an object: «turn up» = arrive.
+= Apareció en la fiesta con dos horas de retraso.
+I love this song! ___! | Turn it up | Turn up it | Turn up | With an object, «turn up» = make louder; pronoun in the middle.
+= ¡Me encanta esta canción! ¡Súbela!
+
+## Long objects and questions
+> With a long object, put the particle first: «Pick up all the toys on the floor» sounds better than splitting it. In questions and relative clauses, the particle stays with the verb: «What are you looking for?»
+___ that are lying on the floor. | Pick up all the toys | Pick all the toys up that | Up pick all the toys | With a long object, the particle goes first.
+= Recoge todos los juguetes que hay por el suelo.
+What are you ___? | looking for | for looking | looking | The particle stays with the verb, at the end of the question.
+= ¿Qué estás buscando?
+This is the house I ___. | grew up in | grew in up | in grew up | The particle and preposition stay after the verb.
+= Esta es la casa en la que crecí.
+Who are you ___? | waiting for | for waiting | waiting | The preposition stays at the end of the question.
+= ¿A quién estás esperando?
+She ___ she had received from her friends over the years. | threw away all the letters | threw all the letters away that | away threw all the letters | Long object: particle first.
+= Tiró todas las cartas que había recibido de sus amigos a lo largo de los años.
+That's the man I told you ___. | about | about him | of | The preposition goes at the end: no extra «him».
+= Ese es el hombre del que te hablé.
+Which bus do I need to ___? | get on | on get | get on it | The particle stays with the verb; don't repeat the object.
+= ¿A qué autobús tengo que subirme?
+Is this the problem you can't ___? | deal with | deal with it | with deal | The object is already «the problem»: don't add «it».
+= ¿Es este el problema del que no puedes ocuparte?
+
+## Mixed practice
+> Everything together: nouns can go in the middle or after separable verbs, pronouns always in the middle, inseparable and three-word verbs never split, and some verbs change meaning with or without an object.
+My car ___ on the motorway. | broke down | broke it down | broke down it | Without an object: «break down» = stop working.
+= Mi coche se averió en la autopista.
+These boxes are heavy. Can you help me ___? | carry them up | carry up them | up carry them | Pronoun in the middle.
+= Estas cajas pesan. ¿Me ayudas a subirlas?
+I haven't ___ yet. | got over the shock | got the shock over | over got the shock | «Get over» is inseparable.
+= Todavía no me he recuperado del susto.
+I know you hate the noise, but you'll have to ___. | put up with it | put it up with | put up it with | Three-word verb: never separate.
+= Sé que odias el ruido, pero tendrás que aguantarlo.
+The form is ready. Please ___ and sign it. | fill it in | fill in it | in fill it | Pronoun in the middle.
+= El formulario está listo. Por favor, rellénalo y fírmalo.
+The kids ___ when the teacher came in. | calmed down | calmed it down | calmed down it | Without an object: «calm down».
+= Los niños se calmaron cuando entró la profesora.
+I'll ___ at seven. | pick you up | pick up you | up pick you | Pronoun in the middle.
+= Te recojo a las siete.
+She ___ the moment they met. | fell for him | fell him for | for fell him | «Fall for» is inseparable.
+= Se enamoró de él en cuanto se conocieron.

@@ -1,0 +1,325 @@
+// Verb forms: given the infinitive, write the -ing form, the past simple and the past participle.
+// «# Group | level», then «> Rule shown in every lesson of the group», then «## Lesson» and
+// «verb = Spanish | -ing form | past simple | past participle».
+// Separate two correct spellings with « / », British first: travelled / traveled.
+
+# Regular verbs: add -ing and -ed | 1
+> Most verbs just add -ing and -ed, and the past simple and the past participle are the same: work → working, worked, worked.
+## Everyday regular verbs
+work = trabajar | working | worked | worked
+play = jugar | playing | played | played
+watch = mirar, ver | watching | watched | watched
+listen = escuchar | listening | listened | listened
+help = ayudar | helping | helped | helped
+cook = cocinar | cooking | cooked | cooked
+clean = limpiar | cleaning | cleaned | cleaned
+walk = caminar | walking | walked | walked
+## More regular verbs
+ask = preguntar | asking | asked | asked
+call = llamar | calling | called | called
+open = abrir | opening | opened | opened
+start = empezar | starting | started | started
+want = querer | wanting | wanted | wanted
+need = necesitar | needing | needed | needed
+look = mirar | looking | looked | looked
+wait = esperar | waiting | waited | waited
+## Regular verbs at home and at work
+answer = responder | answering | answered | answered
+finish = terminar | finishing | finished | finished
+paint = pintar | painting | painted | painted
+visit = visitar | visiting | visited | visited
+rain = llover | raining | rained | rained
+jump = saltar | jumping | jumped | jumped
+laugh = reírse | laughing | laughed | laughed
+remember = recordar | remembering | remembered | remembered
+kick = dar una patada | kicking | kicked | kicked
+
+# Verbs ending in -e | 1
+> A silent -e disappears before -ing, and the past only adds -d: live → living, lived. But -ee, -ye and -oe keep the e: agree → agreeing.
+## Drop the -e
+live = vivir | living | lived | lived
+dance = bailar | dancing | danced | danced
+like = gustar | liking | liked | liked
+love = encantar, amar | loving | loved | loved
+hate = odiar | hating | hated | hated
+smile = sonreír | smiling | smiled | smiled
+close = cerrar | closing | closed | closed
+move = mover, mudarse | moving | moved | moved
+## Drop the -e again
+use = usar | using | used | used
+change = cambiar | changing | changed | changed
+arrive = llegar | arriving | arrived | arrived
+decide = decidir | deciding | decided | decided
+hope = esperar (desear) | hoping | hoped | hoped
+prepare = preparar | preparing | prepared | prepared
+believe = creer | believing | believed | believed
+receive = recibir | receiving | received | received
+## Careful with -ee, -ye and -oe
+agree = estar de acuerdo | agreeing | agreed | agreed
+free = liberar | freeing | freed | freed
+guarantee = garantizar | guaranteeing | guaranteed | guaranteed
+referee = arbitrar | refereeing | refereed | refereed
+dye = teñir | dyeing | dyed | dyed
+tiptoe = andar de puntillas | tiptoeing | tiptoed | tiptoed
+canoe = ir en canoa | canoeing | canoed | canoed
+
+# Verbs ending in -y | 1
+> After a consonant, -y becomes -ied in the past (study → studied), but the -ing form keeps the y (studying). After a vowel, the y never changes: enjoy → enjoyed.
+## Consonant + y
+study = estudiar | studying | studied | studied
+try = intentar, probar | trying | tried | tried
+cry = llorar | crying | cried | cried
+carry = llevar, cargar | carrying | carried | carried
+worry = preocuparse | worrying | worried | worried
+marry = casarse con | marrying | married | married
+hurry = darse prisa | hurrying | hurried | hurried
+copy = copiar | copying | copied | copied
+## Vowel + y, and more
+enjoy = disfrutar | enjoying | enjoyed | enjoyed
+stay = quedarse | staying | stayed | stayed
+obey = obedecer | obeying | obeyed | obeyed
+annoy = molestar | annoying | annoyed | annoyed
+destroy = destruir | destroying | destroyed | destroyed
+delay = retrasar | delaying | delayed | delayed
+apply = solicitar, aplicar | applying | applied | applied
+reply = contestar | replying | replied | replied
+
+# Doubling the last consonant | 2
+> One-syllable verbs ending in vowel + consonant double it: stop → stopping, stopped. Longer verbs double it only when the stress is at the end: prefer → preferring, but visit → visiting. W, x and y never double. In British English a final -l always doubles: travel → travelling.
+## Short verbs that double
+stop = parar | stopping | stopped | stopped
+plan = planear | planning | planned | planned
+shop = ir de compras | shopping | shopped | shopped
+drop = dejar caer | dropping | dropped | dropped
+rob = robar (a alguien) | robbing | robbed | robbed
+hug = abrazar | hugging | hugged | hugged
+clap = aplaudir | clapping | clapped | clapped
+chat = charlar | chatting | chatted | chatted
+## Long verbs stressed at the end
+prefer = preferir | preferring | preferred | preferred
+admit = admitir | admitting | admitted | admitted
+regret = arrepentirse de | regretting | regretted | regretted
+occur = ocurrir | occurring | occurred | occurred
+permit = permitir | permitting | permitted | permitted
+refer = referirse | referring | referred | referred
+commit = cometer | committing | committed | committed
+control = controlar | controlling | controlled | controlled
+## No doubling here
+happen = pasar, ocurrir | happening | happened | happened
+offer = ofrecer | offering | offered | offered
+enter = entrar | entering | entered | entered
+order = pedir, ordenar | ordering | ordered | ordered
+develop = desarrollar | developing | developed | developed
+edit = editar | editing | edited | edited
+wonder = preguntarse | wondering | wondered | wondered
+fix = arreglar | fixing | fixed | fixed
+snow = nevar | snowing | snowed | snowed
+## British double l
+travel = viajar | travelling / traveling | travelled / traveled | travelled / traveled
+cancel = cancelar | cancelling / canceling | cancelled / canceled | cancelled / canceled
+label = etiquetar | labelling / labeling | labelled / labeled | labelled / labeled
+model = posar como modelo | modelling / modeling | modelled / modeled | modelled / modeled
+signal = hacer señales | signalling / signaling | signalled / signaled | signalled / signaled
+quarrel = discutir, pelearse | quarrelling / quarreling | quarrelled / quarreled | quarrelled / quarreled
+
+# Verbs ending in -ie and -c | 2
+> -ie becomes -y before -ing: die → dying. Verbs ending in -c add a k before -ing and -ed: panic → panicking, panicked.
+## -ie and -c
+die = morir | dying | died | died
+tie = atar | tying | tied | tied
+untie = desatar | untying | untied | untied
+lie = mentir | lying | lied | lied
+panic = entrar en pánico | panicking | panicked | panicked
+picnic = ir de picnic | picnicking | picnicked | picnicked
+mimic = imitar | mimicking | mimicked | mimicked
+traffic = traficar | trafficking | trafficked | trafficked
+
+# Irregular: three forms the same | 2
+> Some irregular verbs never change: cut → cut, cut. Only the -ing form is different. «Read» is spelt the same but sounds different in the past: /red/.
+## Same, same, same
+cut = cortar | cutting | cut | cut
+put = poner | putting | put | put
+hit = golpear | hitting | hit | hit
+let = dejar, permitir | letting | let | let
+set = fijar, colocar | setting | set | set
+shut = cerrar | shutting | shut | shut
+cost = costar | costing | cost | cost
+hurt = hacer daño | hurting | hurt | hurt
+## Same, same, same again
+quit = dejar (un hábito) | quitting | quit | quit
+bet = apostar | betting | bet | bet
+burst = reventar | bursting | burst | burst
+spread = extender, untar | spreading | spread | spread
+split = dividir | splitting | split | split
+upset = disgustar | upsetting | upset | upset
+broadcast = emitir | broadcasting | broadcast | broadcast
+cast = lanzar, dar un papel | casting | cast | cast
+read = leer | reading | read | read
+
+# Irregular: past and participle the same | 2
+> Many irregular verbs use the same form for the past simple and the past participle: buy → bought, bought.
+## -ought and -aught
+buy = comprar | buying | bought | bought
+bring = traer | bringing | brought | brought
+think = pensar | thinking | thought | thought
+fight = luchar, pelear | fighting | fought | fought
+catch = atrapar, coger | catching | caught | caught
+teach = enseñar | teaching | taught | taught
+seek = buscar | seeking | sought | sought
+## Ending in -t
+sleep = dormir | sleeping | slept | slept
+keep = guardar, mantener | keeping | kept | kept
+feel = sentir | feeling | felt | felt
+leave = irse, dejar | leaving | left | left
+meet = conocer, quedar con | meeting | met | met
+lose = perder | losing | lost | lost
+send = enviar | sending | sent | sent
+spend = gastar, pasar (tiempo) | spending | spent | spent
+## Ending in -t again
+build = construir | building | built | built
+lend = prestar | lending | lent | lent
+mean = significar | meaning | meant | meant
+sweep = barrer | sweeping | swept | swept
+weep = llorar | weeping | wept | wept
+bend = doblar | bending | bent | bent
+deal = repartir, tratar | dealing | dealt | dealt
+creep = arrastrarse | creeping | crept | crept
+## Ending in -d
+have = tener | having | had | had
+make = hacer, fabricar | making | made | made
+say = decir | saying | said | said
+pay = pagar | paying | paid | paid
+hear = oír | hearing | heard | heard
+sell = vender | selling | sold | sold
+tell = contar, decir | telling | told | told
+find = encontrar | finding | found | found
+hold = sostener | holding | held | held
+## More of the same
+stand = estar de pie | standing | stood | stood
+understand = entender | understanding | understood | understood
+win = ganar | winning | won | won
+sit = sentarse | sitting | sat | sat
+get = conseguir | getting | got | got / gotten
+lead = guiar, liderar | leading | led | led
+feed = dar de comer | feeding | fed | fed
+shoot = disparar | shooting | shot | shot
+light = encender | lighting | lit / lighted | lit / lighted
+slide = deslizarse | sliding | slid | slid
+## Learnt or learned?
+learn = aprender | learning | learnt / learned | learnt / learned
+dream = soñar | dreaming | dreamt / dreamed | dreamt / dreamed
+burn = quemar | burning | burnt / burned | burnt / burned
+smell = oler | smelling | smelt / smelled | smelt / smelled
+spell = deletrear | spelling | spelt / spelled | spelt / spelled
+spill = derramar | spilling | spilt / spilled | spilt / spilled
+lean = apoyarse | leaning | leant / leaned | leant / leaned
+spoil = estropear, mimar | spoiling | spoilt / spoiled | spoilt / spoiled
+## Odd ones out
+lay = poner, colocar | laying | laid | laid
+dig = cavar | digging | dug | dug
+stick = pegar | sticking | stuck | stuck
+hang = colgar | hanging | hung | hung
+swing = balancearse | swinging | swung | swung
+strike = golpear, hacer huelga | striking | struck | struck
+flee = huir | fleeing | fled | fled
+bind = atar, encuadernar | binding | bound | bound
+grind = moler | grinding | ground | ground
+wind = enrollar, dar cuerda | winding | wound | wound
+
+# Irregular: three different forms | 3
+> The most irregular verbs have three different forms: go → went, gone. Many past participles end in -n or -en.
+## The essentials
+be = ser, estar | being | was / were | been
+go = ir | going | went | gone
+do = hacer | doing | did | done
+see = ver | seeing | saw | seen
+come = venir | coming | came | come
+become = llegar a ser | becoming | became | become
+run = correr | running | ran | run
+eat = comer | eating | ate | eaten
+## Participles in -en
+take = tomar, coger | taking | took | taken
+give = dar | giving | gave | given
+write = escribir | writing | wrote | written
+drive = conducir | driving | drove | driven
+ride = montar (en bici, a caballo) | riding | rode | ridden
+rise = subir, elevarse | rising | rose | risen
+fall = caer | falling | fell | fallen
+forget = olvidar | forgetting | forgot | forgotten
+## More participles in -en
+speak = hablar | speaking | spoke | spoken
+break = romper | breaking | broke | broken
+choose = elegir | choosing | chose | chosen
+steal = robar (algo) | stealing | stole | stolen
+wake = despertar | waking | woke | woken
+freeze = congelar | freezing | froze | frozen
+hide = esconder | hiding | hid | hidden
+bite = morder | biting | bit | bitten
+## Even more participles in -en
+forgive = perdonar | forgiving | forgave | forgiven
+shake = agitar, temblar | shaking | shook | shaken
+mistake = confundir | mistaking | mistook | mistaken
+beat = vencer, batir | beating | beat | beaten
+swell = hincharse | swelling | swelled | swollen / swelled
+prove = demostrar | proving | proved | proven / proved
+forbid = prohibir | forbidding | forbade | forbidden
+undertake = emprender | undertaking | undertook | undertaken
+## -ew and -own
+know = saber, conocer | knowing | knew | known
+grow = crecer | growing | grew | grown
+throw = lanzar | throwing | threw | thrown
+blow = soplar | blowing | blew | blown
+fly = volar | flying | flew | flown
+draw = dibujar | drawing | drew | drawn
+show = mostrar | showing | showed | shown / showed
+withdraw = retirar | withdrawing | withdrew | withdrawn
+## -ore and -orn
+wear = llevar puesto | wearing | wore | worn
+tear = rasgar | tearing | tore | torn
+swear = jurar | swearing | swore | sworn
+bear = soportar | bearing | bore | borne
+sew = coser | sewing | sewed | sewn / sewed
+lie down = tumbarse | lying down | lay down | lain down
+overthrow = derrocar | overthrowing | overthrew | overthrown
+
+# Irregular: i, a, u | 3
+> A family of verbs changes its vowel from i to a in the past and to u in the participle: sing → sang, sung.
+## i, a, u
+sing = cantar | singing | sang | sung
+drink = beber | drinking | drank | drunk
+swim = nadar | swimming | swam | swum
+begin = empezar | beginning | began | begun
+ring = sonar, llamar | ringing | rang | rung
+sink = hundirse | sinking | sank | sunk
+shrink = encoger | shrinking | shrank | shrunk
+stink = apestar | stinking | stank | stunk
+spring = saltar, brotar | springing | sprang | sprung
+
+# Irregular verbs for experts | 4
+> Less common verbs, but they turn up in books, the news and songs. And some look irregular but aren't.
+## Rare but real
+arise = surgir | arising | arose | arisen
+awake = despertar | awaking | awoke | awoken
+foresee = prever | foreseeing | foresaw | foreseen
+forsake = abandonar | forsaking | forsook | forsaken
+slay = matar (literario) | slaying | slew | slain
+stride = andar a zancadas | striding | strode | stridden
+tread = pisar | treading | trod | trodden
+weave = tejer | weaving | wove | woven
+## Rare but real again
+cling = aferrarse | clinging | clung | clung
+fling = arrojar | flinging | flung | flung
+sting = picar (un insecto) | stinging | stung | stung
+wring = escurrir, retorcer | wringing | wrung | wrung
+spit = escupir | spitting | spat / spit | spat / spit
+shine = brillar | shining | shone | shone
+bleed = sangrar | bleeding | bled | bled
+breed = criar (animales) | breeding | bred | bred
+dwell = residir | dwelling | dwelt / dwelled | dwelt / dwelled
+## Easily confused
+raise = levantar, subir algo | raising | raised | raised
+found = fundar | founding | founded | founded
+fell = talar | felling | felled | felled
+wound = herir | wounding | wounded | wounded
+flow = fluir | flowing | flowed | flowed
+saw = serrar | sawing | sawed | sawn / sawed

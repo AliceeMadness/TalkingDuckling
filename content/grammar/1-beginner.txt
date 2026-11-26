@@ -1,0 +1,486 @@
+// Grammar. «# Group | level», «## Lesson», «> Rule» and then
+// «Sentence with ___ | right answer | wrong option | [another wrong option] | Explanation»,
+// with «= Spanish translation of the whole sentence» on the next line.
+
+# The verb "to be" | 1
+## Am, is, are
+> «To be» has three forms in the present: I am, he/she/it is, and we/you/they are. In speech they are usually shortened: I'm, she's, they're.
+I ___ from Spain. | am | is | are | With «I», always «am».
+= Soy de España.
+My sister ___ a doctor. | is | are | am | «My sister» is «she», so «is».
+= Mi hermana es médica.
+We ___ very tired today. | are | is | am | With «we», «are».
+= Hoy estamos muy cansados.
+The children ___ at school. | are | is | «The children» is plural: «they are».
+= Los niños están en el colegio.
+It ___ cold outside. | is | are | am | «It» goes with «is».
+= Hace frío fuera.
+You ___ my best friend. | are | is | am | «You» always takes «are», singular or plural.
+= Eres mi mejor amigo.
+My parents ___ on holiday. | are | is | Two people, so plural: «are».
+= Mis padres están de vacaciones.
+London ___ a big city. | is | are | One city is singular: «is».
+= Londres es una ciudad grande.
+
+## Negatives and questions with "be"
+> To make «be» negative, add «not»: I'm not, she isn't, they aren't. In questions, «be» goes before the subject: Are you ready?
+I ___ hungry, thanks. | am not | don't | isn't | «Be» doesn't use «do»: «I am not» (I'm not) hungry.
+= No tengo hambre, gracias.
+She ___ at home right now. | isn't | doesn't | aren't | «She» + «is not» = «isn't».
+= Ahora mismo no está en casa.
+___ you ready? | Are | Do | Is | In questions «be» goes first: «Are you…?»
+= ¿Estás listo?
+___ your brother older than you? | Is | Does | Are | «Your brother» is «he»: «Is he…?»
+= ¿Tu hermano es mayor que tú?
+They ___ from Italy, they're from France. | aren't | isn't | don't | «They» + «are not» = «aren't».
+= No son de Italia, son de Francia.
+Where ___ my keys? | are | is | do | «Keys» is plural: «Where are…?»
+= ¿Dónde están mis llaves?
+"Is it expensive?" "No, it ___." | isn't | doesn't | aren't | Short answers repeat the verb: «No, it isn't».
+= —¿Es caro? —No, no lo es.
+How old ___ you? | are | have | do | In English you «are» an age: «How old are you?», not «have».
+= ¿Cuántos años tienes?
+
+## Be for age, feelings and the weather
+> English uses «be» where Spanish uses «tener» for age, hunger, thirst, heat, cold and fear: I'm 20, I'm hungry, I'm cold.
+I ___ twenty-five years old. | am | have | «Tener años» is «be» in English: «I'm 25».
+= Tengo veinticinco años.
+Can I have some water? I ___ thirsty. | am | have | «Tener sed» is «be thirsty».
+= ¿Me das agua? Tengo sed.
+Close the window, please. We ___ cold. | are | have | «Tener frío» is «be cold».
+= Cierra la ventana, por favor. Tenemos frío.
+My dog ___ afraid of cats. | is | has | «Tener miedo» is «be afraid».
+= Mi perro tiene miedo de los gatos.
+You ___ right, I was wrong. | are | have | «Tener razón» is «be right».
+= Tienes razón, me equivoqué.
+Let's eat, I ___ very hungry. | am | have | «Tener hambre» is «be hungry».
+= Comamos, tengo mucha hambre.
+It ___ sunny and hot today. | is | has | makes | For the weather English uses «it is»: «It's hot», not «It makes hot».
+= Hoy hace sol y calor.
+Don't worry, I ___ in a hurry. | am not | haven't | «Tener prisa» is «be in a hurry».
+= No te preocupes, no tengo prisa.
+
+# Nouns and articles | 1
+## A or an
+> Use «a» before a consonant sound and «an» before a vowel sound. It's the sound that counts: «an hour» (the h is silent), but «a university» (it sounds like «you»).
+She's ___ engineer. | an | a | «Engineer» starts with a vowel sound: «an».
+= Es ingeniera.
+I have ___ new car. | a | an | «New» starts with a consonant sound: «a».
+= Tengo un coche nuevo.
+We waited for ___ hour. | an | a | The h in «hour» is silent, so it sounds like a vowel: «an hour».
+= Esperamos una hora.
+He studies at ___ university in Leeds. | a | an | «University» starts with the sound «you», a consonant sound: «a».
+= Estudia en una universidad de Leeds.
+Would you like ___ orange? | an | a | «Orange» starts with a vowel sound: «an».
+= ¿Quieres una naranja?
+It's ___ honour to meet you. | an | a | Silent h again: «an honour».
+= Es un honor conocerle.
+I need ___ umbrella. | an | a | «Umbrella» starts with a vowel sound: «an».
+= Necesito un paraguas.
+She is ___ European writer. | a | an | «European» starts with the sound «you»: «a».
+= Es una escritora europea.
+
+## Plurals
+> Most nouns add -s. Nouns ending in -s, -sh, -ch, -x add -es; consonant + y becomes -ies. Some plurals are irregular: man → men, child → children, foot → feet.
+I've got two ___. | brothers | brother | brotheres | Most nouns just add -s.
+= Tengo dos hermanos.
+There are three ___ on the table. | boxes | boxs | box | After -x, add -es.
+= Hay tres cajas en la mesa.
+Our city has many ___. | parties | partys | partyes | Consonant + y changes to -ies.
+= Nuestra ciudad tiene muchas fiestas.
+How many ___ do you have? | children | childs | childrens | «Child» has an irregular plural: «children».
+= ¿Cuántos hijos tienes?
+My ___ hurt after the walk. | feet | foots | feets | «Foot» becomes «feet».
+= Me duelen los pies después de la caminata.
+There are two ___ at the door. | women | womans | woman | «Woman» becomes «women».
+= Hay dos mujeres en la puerta.
+Brush your ___ before bed. | teeth | tooths | tooth | «Tooth» becomes «teeth».
+= Lávate los dientes antes de dormir.
+The farmer has fifty ___. | sheep | sheeps | «Sheep» is the same in the plural.
+= El granjero tiene cincuenta ovejas.
+
+## This, that, these, those
+> «This» (singular) and «these» (plural) are for things near you. «That» (singular) and «those» (plural) are for things further away.
+___ is my phone, here in my hand. | This | These | Those | One thing, near: «this».
+= Este es mi móvil, aquí en mi mano.
+Look at ___ birds in the sky! | those | that | these | Several things, far away: «those».
+= ¡Mira esos pájaros en el cielo!
+___ shoes are new. I'm wearing them now. | These | This | That | Plural and near: «these».
+= Estos zapatos son nuevos. Los llevo puestos ahora.
+Who is ___ man over there? | that | this | those | One person, far away: «that».
+= ¿Quién es ese hombre de allí?
+Are ___ your glasses on the shelf over there? | those | that | this | Plural and far: «those».
+= ¿Esas de la estantería de allí son tus gafas?
+I love ___ song we're listening to. | this | these | those | One thing, here and now: «this».
+= Me encanta esta canción que estamos escuchando.
+___ apples in my bag are for you. | These | This | Plural and near: «these».
+= Estas manzanas de mi bolsa son para ti.
+Do you remember ___ day at the beach last summer? | that | this | those | A moment far in time works like «far away»: «that».
+= ¿Te acuerdas de aquel día en la playa el verano pasado?
+
+## The or no article
+> Use «the» for something specific or already mentioned. Don't use any article for things in general: «I like dogs», «Life is hard», «Breakfast is ready».
+I love ___. | music | the music | Things in general take no article: «I love music».
+= Me encanta la música.
+Can you pass me ___, please? | the salt | salt | a salt | A specific thing we both can see: «the salt».
+= ¿Me pasas la sal, por favor?
+___ are very loyal animals. | Dogs | The dogs | Dogs in general: no article.
+= Los perros son animales muy leales.
+___ next door bark all night. | The dogs | Dogs | Specific dogs (the ones next door): «the».
+= Los perros de al lado ladran toda la noche.
+We have ___ on Mondays. | English | the English | School subjects and languages have no article.
+= Tenemos inglés los lunes.
+She goes to work ___. | by bus | by the bus | in the bus | «By bus», «by car», «by train»: no article.
+= Va al trabajo en autobús.
+___ rises in the east. | The sun | Sun | A sun | There's only one sun: «the sun».
+= El sol sale por el este.
+What time do you have ___? | dinner | the dinner | a dinner | Meals usually have no article: «have dinner».
+= ¿A qué hora cenas?
+
+# Pronouns and possessives | 1
+## Subject and object pronouns
+> Subject pronouns go before the verb (I, he, she, we, they). Object pronouns go after the verb or a preposition (me, him, her, us, them).
+Can you help ___? | me | I | my | After the verb, the object form: «me».
+= ¿Me puedes ayudar?
+___ and I are best friends. | She | Her | The subject of the verb: «she».
+= Ella y yo somos mejores amigas.
+I called ___ yesterday, but he didn't answer. | him | he | his | After «called», the object form: «him».
+= Le llamé ayer, pero no contestó.
+This present is for ___. | you | your | After a preposition, the object form: «you».
+= Este regalo es para ti.
+Do you know Anna and Paul? I see ___ every day. | them | they | their | Object form of «they»: «them».
+= ¿Conoces a Anna y a Paul? Los veo todos los días.
+___ are going to the cinema tonight. | We | Us | Subject of the verb: «we».
+= Esta noche vamos al cine.
+Come with ___! | us | we | our | After «with», the object form: «us».
+= ¡Ven con nosotros!
+I like your sister. ___ is very kind. | She | Her | It | Subject of «is», a woman: «she».
+= Me cae bien tu hermana. Es muy amable.
+
+## Possessive adjectives and pronouns
+> Possessive adjectives go before a noun (my, your, his, her, its, our, their). Possessive pronouns stand alone (mine, yours, his, hers, ours, theirs).
+This is ___ car. | my | mine | me | Before a noun, the adjective: «my car».
+= Este es mi coche.
+That bag isn't mine. It's ___. | hers | her | she | Alone, without a noun: «hers».
+= Ese bolso no es mío. Es suyo (de ella).
+The dog wagged ___ tail. | its | it's | it | «Its» is possessive; «it's» means «it is».
+= El perro movió la cola.
+They sold ___ house last year. | their | there | they're | «Their» is possessive; «there» is a place and «they're» is «they are».
+= Vendieron su casa el año pasado.
+Is this pen ___? | yours | your | yours' | Alone, without a noun: «yours», with no apostrophe.
+= ¿Este boli es tuyo?
+He forgot ___ keys again. | his | her | its | A man's keys: «his».
+= Se le han olvidado las llaves otra vez.
+We love ___ new flat. | our | ours | us | Before a noun: «our».
+= Nos encanta nuestro piso nuevo.
+"Whose coat is this?" "It's ___." | mine | my | me | Alone, without a noun: «mine».
+= —¿De quién es este abrigo? —Es mío.
+
+## The possessive 's
+> To say who something belongs to, add 's to the person: «Maria's car». After a regular plural ending in s, add only the apostrophe: «my parents' house».
+This is ___ bike. | Tom's | Toms | Toms' | One person: «Tom's».
+= Esta es la bici de Tom.
+My ___ house is in the country. | parents' | parent's | parents | Plural ending in s: just the apostrophe.
+= La casa de mis padres está en el campo.
+The ___ toys are everywhere. | children's | childrens' | childs' | Irregular plural without s: add 's.
+= Los juguetes de los niños están por todas partes.
+Is that your ___ car? | sister's | sisters | sister | One sister: «sister's».
+= ¿Ese es el coche de tu hermana?
+We stayed at ___ for the weekend. | James's | James' s | Jame's | Names ending in s can add 's: «James's».
+= Pasamos el fin de semana en casa de James.
+The ___ office is on the second floor. | manager's | managers | manager | One manager: «manager's».
+= El despacho del director está en la segunda planta.
+___ name is Luna. | My cat's | My cats | Cat's my | The owner goes first with 's: «my cat's name».
+= Mi gata se llama Luna.
+Today is ___ Day. | Mother's | Mothers | Mothers' | The fixed name of the day: «Mother's Day».
+= Hoy es el Día de la Madre.
+
+# Present simple | 1
+## He works, she goes
+> In the present simple, add -s to the verb with he, she and it: «She works». Verbs ending in -sh, -ch, -ss, -o and -x add -es, and consonant + y becomes -ies.
+My brother ___ in a bank. | works | work | working | «My brother» is «he»: add -s.
+= Mi hermano trabaja en un banco.
+She ___ to the gym every day. | goes | gos | go | «Go» adds -es: «goes».
+= Va al gimnasio todos los días.
+They ___ near the beach. | live | lives | living | With «they», no -s.
+= Viven cerca de la playa.
+He ___ TV after dinner. | watches | watchs | watch | After -ch, add -es.
+= Ve la tele después de cenar.
+My dad ___ the dishes. | washes | washs | wash | After -sh, add -es.
+= Mi padre friega los platos.
+Lucy ___ French at university. | studies | studys | study | Consonant + y becomes -ies.
+= Lucy estudia francés en la universidad.
+The shop ___ at nine. | opens | open | opening | «The shop» is «it»: add -s.
+= La tienda abre a las nueve.
+I ___ coffee every morning. | drink | drinks | With «I», no -s.
+= Tomo café todas las mañanas.
+
+## Do and does: questions
+> Questions in the present simple use «do» (I, you, we, they) or «does» (he, she, it). After «does», the verb has no -s: «Does she work?»
+___ you like pizza? | Do | Does | Are | «You» takes «do».
+= ¿Te gusta la pizza?
+___ your mother speak English? | Does | Do | Is | «Your mother» is «she»: «does».
+= ¿Tu madre habla inglés?
+Where ___ they live? | do | does | are | «They» takes «do».
+= ¿Dónde viven?
+Does he ___ in Madrid? | work | works | working | After «does», the verb has no -s.
+= ¿Trabaja en Madrid?
+What time ___ the film start? | does | do | is | «The film» is «it»: «does».
+= ¿A qué hora empieza la película?
+How often ___ you go swimming? | do | does | are | «You» takes «do».
+= ¿Con qué frecuencia vas a nadar?
+"Do you have a pet?" "Yes, I ___." | do | have | am | Short answers use the auxiliary: «Yes, I do».
+= —¿Tienes mascota? —Sí.
+What ___ this word mean? | does | do | is | «This word» is «it»: «does».
+= ¿Qué significa esta palabra?
+
+## Don't and doesn't
+> Negatives in the present simple use «don't» (I, you, we, they) or «doesn't» (he, she, it), and the verb without -s.
+I ___ eat meat. | don't | doesn't | not | With «I», «don't».
+= No como carne.
+She ___ like horror films. | doesn't | don't | isn't | With «she», «doesn't».
+= No le gustan las películas de miedo.
+He doesn't ___ a car. | have | has | having | After «doesn't», the verb has no -s.
+= No tiene coche.
+We ___ work on Sundays. | don't | doesn't | aren't | With «we», «don't».
+= No trabajamos los domingos.
+My phone ___ work. | doesn't | don't | isn't | «My phone» is «it»: «doesn't».
+= Mi móvil no funciona.
+They ___ understand the question. | don't | doesn't | aren't | With «they», «don't».
+= No entienden la pregunta.
+It doesn't ___ much. | cost | costs | costing | After «doesn't», no -s.
+= No cuesta mucho.
+My cat ___ drink milk. | doesn't | don't | not | «My cat» is «it»: «doesn't».
+= Mi gato no bebe leche.
+
+## Always, usually, never
+> Adverbs of frequency (always, usually, often, sometimes, never) go before the main verb but after «be»: «I always walk», «She is always late».
+I ___ have breakfast at home. | usually | am usually | Before the main verb: «I usually have».
+= Normalmente desayuno en casa.
+She ___ late for class. | is never | never is | After «be»: «She is never late».
+= Nunca llega tarde a clase.
+We ___ go to the cinema on Fridays. | often | are often | Before the main verb «go».
+= A menudo vamos al cine los viernes.
+He ___ tired after work. | is always | always is | After «be»: «He is always tired».
+= Siempre está cansado después del trabajo.
+They ___ eat fish. | never | don't never | «Never» is already negative; don't add «don't».
+= Nunca comen pescado.
+Do you ___ cook at home? | often | often do | In questions, it goes before the main verb: «Do you often cook?»
+= ¿Cocinas a menudo en casa?
+It ___ rains in summer here. | hardly ever | hardly ever is | Before the main verb «rains».
+= Aquí casi nunca llueve en verano.
+I ___ happy when I'm with you. | am always | always am | After «be»: «I am always happy».
+= Siempre estoy feliz cuando estoy contigo.
+
+# There is and have got | 1
+## There is, there are
+> «There is» (singular) and «there are» (plural) say that something exists: «There's a bank near here». They translate Spanish «hay».
+___ a supermarket near my house. | There's | There are | It's | One supermarket: «there is», shortened to «there's».
+= Hay un supermercado cerca de mi casa.
+___ two bathrooms in the flat. | There are | There is | Have | Plural: «there are».
+= Hay dos baños en el piso.
+___ any milk in the fridge? | Is there | Are there | Has | «Milk» is uncountable, so singular: «Is there…?»
+= ¿Hay leche en la nevera?
+___ many people at the party? | Were there | Was there | Had | Past and plural: «Were there…?»
+= ¿Había mucha gente en la fiesta?
+There ___ any chairs in the room. | aren't | isn't | haven't | Plural negative: «there aren't».
+= No hay sillas en la habitación.
+There ___ a problem with your order. | is | are | has | «A problem» is singular: «there is».
+= Hay un problema con su pedido.
+How many students ___ in your class? | are there | there are | is there | In questions, «are» goes before «there».
+= ¿Cuántos alumnos hay en tu clase?
+There ___ a storm last night. | was | were | had | Past and singular: «there was».
+= Anoche hubo una tormenta.
+
+## Have got and has got
+> «Have got» (I, you, we, they) and «has got» (he, she, it) mean «have» for possessions, family and illnesses. It's very common in British English.
+I've ___ two sisters. | got | get | «Have got» is a fixed pair: «I've got».
+= Tengo dos hermanas.
+She ___ blue eyes. | has got | have got | is got | «She» takes «has got», often shortened to «she's got».
+= Tiene los ojos azules.
+___ you got a pen? | Have | Has | Do | In questions «have» goes first: «Have you got…?»
+= ¿Tienes un boli?
+He ___ got any brothers. | hasn't | haven't | doesn't | Negative with «he»: «hasn't got».
+= No tiene hermanos.
+We ___ got time for this. | haven't | hasn't | don't | Negative with «we»: «haven't got».
+= No tenemos tiempo para esto.
+___ your flat got a balcony? | Has | Have | Does | «Your flat» is «it»: «Has it got…?»
+= ¿Tu piso tiene balcón?
+I've got a terrible ___. | headache | head pain | «Have got» is used for illnesses: «I've got a headache».
+= Tengo un dolor de cabeza terrible.
+"Have they got a car?" "No, they ___." | haven't | don't | aren't | Short answer with «have got»: «No, they haven't».
+= —¿Tienen coche? —No.
+
+# Prepositions of time and place | 1
+## In, on, at for time
+> «At» for clock times and short moments (at 5 o'clock, at night). «On» for days and dates (on Monday, on 3 May). «In» for months, years, seasons and parts of the day (in July, in 2020, in the morning).
+The class starts ___ nine o'clock. | at | in | on | Clock times take «at».
+= La clase empieza a las nueve.
+My birthday is ___ June. | in | on | at | Months take «in».
+= Mi cumpleaños es en junio.
+We have a meeting ___ Monday. | on | in | at | Days take «on».
+= Tenemos una reunión el lunes.
+I was born ___ 1998. | in | on | at | Years take «in».
+= Nací en 1998.
+I never study ___ night. | at | in | on | A fixed expression: «at night».
+= Nunca estudio por la noche.
+She goes running ___ the morning. | in | on | at | Parts of the day: «in the morning».
+= Sale a correr por la mañana.
+The party is ___ 31 December. | on | in | at | Dates take «on».
+= La fiesta es el 31 de diciembre.
+It's very cold here ___ winter. | in | on | at | Seasons take «in».
+= Aquí hace mucho frío en invierno.
+
+## In, on, at for place
+> «In» for inside a space (in the kitchen, in Spain). «On» for surfaces and lines (on the table, on the wall, on the second floor). «At» for a point or an event (at the door, at a party, at work).
+Your keys are ___ the table. | on | in | at | A surface: «on».
+= Tus llaves están en la mesa.
+She lives ___ Barcelona. | in | at | on | Cities and countries: «in».
+= Vive en Barcelona.
+I'll meet you ___ the bus stop. | at | in | on | A point where you meet: «at».
+= Te veo en la parada del autobús.
+There's a picture ___ the wall. | on | in | at | A surface: «on the wall».
+= Hay un cuadro en la pared.
+The milk is ___ the fridge. | in | on | at | Inside something: «in».
+= La leche está en la nevera.
+He's not here, he's ___ work. | at | in | on | Fixed expressions: «at work», «at home», «at school».
+= No está aquí, está en el trabajo.
+Our flat is ___ the third floor. | on | in | at | Floors take «on».
+= Nuestro piso está en la tercera planta.
+We had a great time ___ the party. | at | in | on | Events take «at».
+= Lo pasamos genial en la fiesta.
+
+## Next to, between, opposite
+> To say where things are: next to (al lado de), between (entre), opposite (enfrente de), behind (detrás de), in front of (delante de), under (debajo de), above (encima de, sin tocar).
+The bank is ___ the post office and the pharmacy. | between | among | next | «Between» is for two things.
+= El banco está entre correos y la farmacia.
+The cat is sleeping ___ the bed. | under | below of | down | «Under» means directly below something.
+= El gato está durmiendo debajo de la cama.
+There's a park ___ my house; I see it from my window. | opposite | in front | front of | «Opposite» means facing, on the other side.
+= Hay un parque enfrente de mi casa; lo veo desde mi ventana.
+Sit ___ me, there's a free chair here. | next to | next | near of | «Next to» needs «to».
+= Siéntate a mi lado, aquí hay una silla libre.
+The garden is ___ the house. | behind | after | back | For places, «behind», not «after».
+= El jardín está detrás de la casa.
+A taxi stopped ___ the hotel. | in front of | in front | front of | «In front of» has three words.
+= Un taxi paró delante del hotel.
+The lamp hangs ___ the table. | above | on | over of | «Above» means higher, without touching.
+= La lámpara cuelga encima de la mesa.
+She lives ___ the station, only two minutes away. | near | near of | next | «Near» never takes «of».
+= Vive cerca de la estación, a solo dos minutos.
+
+# Can, imperatives and questions | 1
+## Can and can't
+> «Can» is for ability and permission. It's the same for every person, and the verb after it has no «to»: «She can swim», not «She cans to swim».
+She ___ speak three languages. | can | cans | can to | «Can» never adds -s.
+= Sabe hablar tres idiomas.
+I can ___ the piano. | play | to play | playing | After «can», the bare verb.
+= Sé tocar el piano.
+___ I open the window? | Can | Do | Am | «Can» goes first in questions: «Can I…?»
+= ¿Puedo abrir la ventana?
+He ___ come tonight; he's working. | can't | doesn't can | not can | Negative: «can't».
+= No puede venir esta noche; está trabajando.
+___ you help me with this box? | Can | Do | Are | Asking for help: «Can you…?»
+= ¿Me puedes ayudar con esta caja?
+"Can you drive?" "Yes, I ___." | can | do | drive | Short answer: «Yes, I can».
+= —¿Sabes conducir? —Sí.
+We can't ___ the music. | hear | to hear | hearing | After «can't», the bare verb.
+= No oímos la música.
+My grandmother ___ use a smartphone. | can't | doesn't can | cans not | «Can» has no «do» in negatives.
+= Mi abuela no sabe usar un smartphone.
+
+## Imperatives and let's
+> The imperative is the bare verb: «Sit down», «Be careful». The negative uses «don't»: «Don't touch». «Let's» + verb is for suggestions: «Let's go».
+___ careful, the floor is wet! | Be | Are | Is | The imperative of «be» is «be».
+= ¡Ten cuidado, que el suelo está mojado!
+___ touch that, it's hot! | Don't | Not | No | Negative imperative: «don't».
+= ¡No toques eso, que quema!
+___ go to the beach this afternoon. | Let's | Let | Lets | Suggestions: «let's», with an apostrophe.
+= Vamos a la playa esta tarde.
+Please ___ the door when you leave. | close | to close | closes | The imperative is the bare verb.
+= Por favor, cierra la puerta cuando salgas.
+Don't ___ late! | be | are | being | After «don't», the bare verb: «Don't be late».
+= ¡No llegues tarde!
+Let's ___ a taxi. | take | to take | taking | After «let's», the bare verb.
+= Cojamos un taxi.
+___ worry, everything is fine. | Don't | No | Not | Negative imperative: «don't worry».
+= No te preocupes, todo está bien.
+Let's not ___ about work tonight. | talk | to talk | talking | Negative suggestion: «let's not» + bare verb.
+= No hablemos de trabajo esta noche.
+
+## Question words
+> What (qué), where (dónde), when (cuándo), who (quién), why (por qué), how (cómo), which (cuál, entre pocas opciones), whose (de quién), how much / how many (cuánto, cuántos).
+___ do you live? In Bilbao. | Where | When | What | A place: «where».
+= ¿Dónde vives? En Bilbao.
+___ is your birthday? In May. | When | Where | Who | A time: «when».
+= ¿Cuándo es tu cumpleaños? En mayo.
+___ is that woman? She's my aunt. | Who | Whose | What | A person: «who».
+= ¿Quién es esa mujer? Es mi tía.
+___ are you crying? Because I'm sad. | Why | How | What | A reason: «why».
+= ¿Por qué lloras? Porque estoy triste.
+___ do you get to work? By train. | How | What | Where | The way you do something: «how».
+= ¿Cómo vas al trabajo? En tren.
+___ jacket is this? It's Peter's. | Whose | Who | Who's | Who owns it: «whose».
+= ¿De quién es esta chaqueta? Es de Peter.
+___ colour do you prefer, red or blue? | Which | What | Who | Choosing between a few options: «which».
+= ¿Qué color prefieres, rojo o azul?
+___ brothers have you got? Two. | How many | How much | How | Countable plural: «how many».
+= ¿Cuántos hermanos tienes? Dos.
+
+# Quantities | 1
+## Some and any
+> Use «some» in positive sentences and in offers or requests. Use «any» in negatives and most questions.
+There's ___ bread in the kitchen. | some | any | Positive sentence: «some».
+= Hay pan en la cocina.
+We haven't got ___ eggs. | any | some | Negative: «any».
+= No tenemos huevos.
+Have you got ___ questions? | any | some | General question: «any».
+= ¿Tenéis alguna pregunta?
+Would you like ___ tea? | some | any | Offers use «some».
+= ¿Quieres un poco de té?
+I need ___ help with my homework. | some | any | Positive sentence: «some».
+= Necesito ayuda con los deberes.
+There aren't ___ trains after midnight. | any | some | Negative: «any».
+= No hay trenes después de medianoche.
+Can I have ___ water, please? | some | any | Requests use «some».
+= ¿Me pones un poco de agua, por favor?
+Is there ___ sugar in this coffee? | any | some | General question: «any».
+= ¿Este café lleva azúcar?
+
+## Much and many
+> «Many» goes with countable plurals (many books). «Much» goes with uncountable nouns (much money), mostly in negatives and questions. «A lot of» works with both.
+How ___ money do you have? | much | many | «Money» is uncountable: «much».
+= ¿Cuánto dinero tienes?
+There weren't ___ people at the concert. | many | much | «People» is plural: «many».
+= No había mucha gente en el concierto.
+I don't have ___ time. | much | many | «Time» is uncountable: «much».
+= No tengo mucho tiempo.
+How ___ languages do you speak? | many | much | «Languages» is plural: «many».
+= ¿Cuántos idiomas hablas?
+She drinks ___ coffee. | a lot of | much | many | In positive sentences, «a lot of» sounds more natural.
+= Toma mucho café.
+Did you buy ___ things? | many | much | «Things» is plural: «many».
+= ¿Compraste muchas cosas?
+There isn't ___ traffic today. | much | many | «Traffic» is uncountable: «much».
+= Hoy no hay mucho tráfico.
+How ___ is this jacket? | much | many | Asking a price: «How much is…?»
+= ¿Cuánto cuesta esta chaqueta?
+
+## Countable and uncountable
+> Uncountable nouns (information, advice, furniture, news, luggage, bread) have no plural and no «a»: «some advice», «a piece of advice».
+Can you give me some ___? | advice | advices | an advice | «Advice» is uncountable: no -s.
+= ¿Me puedes dar algún consejo?
+I need ___ information about the course. | some | an | a | «Information» is uncountable: no «a».
+= Necesito información sobre el curso.
+The news ___ good today. | is | are | «News» is uncountable and singular: «is».
+= Hoy las noticias son buenas.
+We bought some new ___. | furniture | furnitures | furniture's | «Furniture» is uncountable.
+= Compramos muebles nuevos.
+How much ___ do you have? | luggage | luggages | «Luggage» is uncountable.
+= ¿Cuánto equipaje llevas?
+I'd like ___ of cake, please. | a piece | a | an | To count it, use «a piece of».
+= Quisiera un trozo de tarta, por favor.
+Her hair ___ very long. | is | are | «Hair» on your head is uncountable: «is».
+= Tiene el pelo muy largo.
+He gave me a useful piece of ___. | advice | advise | advices | The noun is «advice»; «advise» is the verb.
+= Me dio un consejo útil.

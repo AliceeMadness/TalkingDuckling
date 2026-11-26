@@ -1,0 +1,23 @@
+rules_version = '2';
+// Not in use yet: the site works without a database while SYNC_URL in assets/js/config.js is empty.
+// When Firebase is added, paste these rules in the Firebase console and publish them.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Only the known profiles exist, and each one holds a bounded block of progress.
+    // Keep this list in step with PROFILES in assets/js/store.js.
+    match /profiles/{profile} {
+      allow get: if profile in ['antia', 'alejandro'];
+      allow create, update: if profile in ['antia', 'alejandro']
+        && request.resource.data.keys().hasOnly(['progress'])
+        && request.resource.data.progress is string
+        && request.resource.data.progress.size() < 300000;
+    }
+    // Duck Tiles games, one document each, shared by the profiles that play them.
+    match /games/{game} {
+      allow get, list: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['game'])
+        && request.resource.data.game is string
+        && request.resource.data.game.size() < 100000;
+    }
+  }
+}

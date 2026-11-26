@@ -1,0 +1,664 @@
+// «WORD = clue». Only the letters A to Z go in the grid.
+// Header: «# Number | Title | level» (1 easy, 2 medium, 3 hard). The number identifies the
+// crossword and its saved progress: never change it. New crosswords take the next free number.
+// Easy crosswords have Spanish clues; medium ones mix both; hard ones are all in English.
+
+# 1 | First flight | 1
+HOUSE = Casa
+DOG = Perro
+SUN = Sol
+SEA = Mar
+FATHER = Padre
+MOTHER = Madre
+MOON = Luna
+EYE = Ojo
+BREAD = Pan
+
+# 2 | At the table | 1
+WATER = Agua
+MILK = Leche
+EGG = Huevo
+CHEESE = Queso
+FISH = Pescado
+WINE = Vino
+SALT = Sal
+APPLE = Manzana
+DINNER = Cena
+
+# 3 | At home | 1
+DOOR = Puerta
+WINDOW = Ventana
+CHAIR = Silla
+TABLE = Mesa
+BED = Cama
+KITCHEN = Cocina
+ROOF = Tejado
+FLOOR = Suelo
+MIRROR = Espejo
+
+# 4 | The family | 1
+BROTHER = Hermano
+SISTER = Hermana
+UNCLE = Tío
+AUNT = Tía
+COUSIN = Primo
+SON = Hijo
+DAUGHTER = Hija
+GRANDMA = Abuela
+BABY = Bebé
+
+# 5 | Animals | 1
+CAT = Gato
+HORSE = Caballo
+COW = Vaca
+SHEEP = Oveja
+RABBIT = Conejo
+MOUSE = Ratón
+DUCK = Pato
+BEAR = Oso
+LION = León
+
+# 6 | Colours | 1
+RED = Rojo
+BLUE = Azul
+GREEN = Verde
+YELLOW = Amarillo
+BLACK = Negro
+WHITE = Blanco
+PINK = Rosa
+GREY = Gris
+ORANGE = Naranja (color)
+
+# 7 | The body | 1
+HEAD = Cabeza
+HAND = Mano
+FOOT = Pie
+NOSE = Nariz
+MOUTH = Boca
+ARM = Brazo
+LEG = Pierna
+HAIR = Pelo
+EAR = Oreja
+
+# 8 | The weather | 1
+RAIN = Lluvia
+SNOW = Nieve
+WIND = Viento
+CLOUD = Nube
+STORM = Tormenta
+HOT = Caluroso
+COLD = Frío
+SUNNY = Soleado
+FOG = Niebla
+
+# 9 | At school | 1
+BOOK = Libro
+PEN = Bolígrafo
+PENCIL = Lápiz
+TEACHER = Profesor
+DESK = Pupitre
+LESSON = Lección
+EXAM = Examen
+RULER = Regla
+CLASS = Clase
+
+# 10 | Clothes | 1
+SHIRT = Camisa
+SKIRT = Falda
+DRESS = Vestido
+COAT = Abrigo
+SHOES = Zapatos
+HAT = Sombrero
+SOCKS = Calcetines
+JACKET = Chaqueta
+SCARF = Bufanda
+
+# 11 | Numbers | 1
+ONE = Uno
+TWO = Dos
+THREE = Tres
+FOUR = Cuatro
+SEVEN = Siete
+EIGHT = Ocho
+TEN = Diez
+TWELVE = Doce
+HUNDRED = Cien
+
+# 12 | Days and months | 1
+MONDAY = Lunes
+FRIDAY = Viernes
+SUNDAY = Domingo
+MAY = Mayo
+JUNE = Junio
+MARCH = Marzo
+APRIL = Abril
+WEEK = Semana
+YEAR = Año
+
+# 13 | Fruit | 1
+PEAR = Pera
+GRAPE = Uva
+LEMON = Limón
+BANANA = Plátano
+CHERRY = Cereza
+MELON = Melón
+PEACH = Melocotón
+PLUM = Ciruela
+MANGO = Mango
+
+# 14 | In the garden | 1
+TREE = Árbol
+FLOWER = Flor
+GRASS = Hierba
+LEAF = Hoja
+ROSE = Rosa (flor)
+BIRD = Pájaro
+SEED = Semilla
+BEE = Abeja
+ANT = Hormiga
+
+# 15 | Around town | 1
+STREET = Calle
+PARK = Parque
+BANK = Banco
+SHOP = Tienda
+MARKET = Mercado
+CHURCH = Iglesia
+BRIDGE = Puente
+SQUARE = Plaza
+CINEMA = Cine
+
+# 16 | Transport | 1
+CAR = Coche
+BUS = Autobús
+TRAIN = Tren
+PLANE = Avión
+BOAT = Barco
+BIKE = Bici
+TAXI = Taxi
+TICKET = Billete
+STATION = Estación
+
+# 17 | Opposites | 1
+LARGE = Grande
+SMALL = Pequeño
+NEW = Nuevo
+OLD = Viejo
+FAST = Rápido
+SLOW = Lento
+CHEAP = Barato
+HAPPY = Feliz
+SAD = Triste
+
+# 18 | Vegetables | 1
+POTATO = Patata
+ONION = Cebolla
+CARROT = Zanahoria
+TOMATO = Tomate
+GARLIC = Ajo
+PEA = Guisante
+LETTUCE = Lechuga
+CORN = Maíz
+BEAN = Judía
+
+# 19 | Everyday verbs | 1
+EAT = Comer
+DRINK = Beber
+SLEEP = Dormir
+WALK = Caminar
+READ = Leer
+WRITE = Escribir
+SING = Cantar
+DANCE = Bailar
+OPEN = Abrir
+
+# 20 | Kitchen things | 1
+FORK = Tenedor
+KNIFE = Cuchillo
+SPOON = Cuchara
+PLATE = Plato
+GLASS = Vaso
+CUP = Taza
+OVEN = Horno
+FRIDGE = Nevera
+PAN = Sartén
+
+# 21 | Jobs | 2
+DOCTOR = Médico
+NURSE = Someone who looks after patients in a hospital
+LAWYER = Abogado
+BAKER = Someone who makes bread
+FARMER = Agricultor
+PILOT = Someone who flies a plane
+WAITER = Camarero
+CHEF = The head cook in a restaurant
+ACTOR = Someone who plays a role in a film
+
+# 22 | Feelings | 2
+ANGRY = Enfadado
+TIRED = Cansado
+BORED = Aburrido
+PROUD = Orgulloso
+AFRAID = Feeling fear
+LONELY = Sad because you are alone
+JEALOUS = Celoso
+CALM = Not nervous or excited
+EXCITED = Emocionado
+
+# 23 | Sports | 2
+TENNIS = Tenis
+GOAL = What you score in football
+TEAM = Equipo
+REFEREE = Árbitro
+BALL = Pelota
+SWIMMING = Natación
+WINNER = The person who comes first
+MATCH = Partido
+SKIING = Sliding down snowy mountains
+
+# 24 | Travel | 2
+PASSPORT = Pasaporte
+SUITCASE = Maleta
+HOTEL = A place where you pay to sleep
+FLIGHT = Vuelo
+BEACH = Playa
+MAP = Mapa
+TOURIST = Someone visiting a place on holiday
+LUGGAGE = Equipaje
+VISA = Permit to enter a country
+
+# 25 | The body inside | 2
+HEART = Corazón
+BRAIN = Cerebro
+BONE = Hueso
+BLOOD = Sangre
+SKIN = Piel
+LUNG = Pulmón
+MUSCLE = Músculo
+STOMACH = Where your food goes after you swallow it
+THROAT = Garganta
+
+# 26 | At the doctor's | 2
+FEVER = Fiebre
+COUGH = Tos
+PILL = Pastilla
+FLU = Gripe
+PAIN = Dolor
+HEALTHY = Sano
+PATIENT = A person who sees a doctor
+INJECTION = Inyección
+COLD = A common illness with a runny nose
+
+# 27 | Nature | 2
+RIVER = Río
+LAKE = Lago
+FOREST = Bosque
+MOUNTAIN = Montaña
+VALLEY = Valle
+ISLAND = Land surrounded by water
+DESERT = Desierto
+CAVE = Cueva
+STONE = Piedra
+
+# 28 | Shopping | 2
+PRICE = Precio
+SALE = A time when shops sell things cheaply
+RECEIPT = Recibo
+QUEUE = Cola (de gente)
+DISCOUNT = Descuento
+CASH = Money in coins and notes
+BASKET = Cesta
+COIN = Moneda
+WALLET = Cartera
+
+# 29 | Music | 2
+SONG = Canción
+GUITAR = Guitarra
+PIANO = An instrument with black and white keys
+DRUMS = Batería
+BAND = Grupo de música
+CONCERT = A live music show
+SINGER = Cantante
+LYRICS = The words of a song
+VIOLIN = Violín
+
+# 30 | Film and TV | 2
+MOVIE = Película (americano)
+SCREEN = Pantalla
+ACTRESS = Actriz
+NEWS = Noticias
+SERIES = Serie
+CARTOON = An animated film for children
+EPISODE = One part of a series
+REMOTE = What you use to change the channel
+DIRECTOR = The person in charge of making a film
+
+# 31 | Computers | 2
+LAPTOP = Portátil
+MOUSE = Ratón (de ordenador)
+SCREEN = Pantalla
+PASSWORD = Contraseña
+EMAIL = Correo electrónico
+PRINTER = Impresora
+DOWNLOAD = Descargar
+KEYBOARD = Teclado
+WEBSITE = A page or pages on the internet
+
+# 32 | The office | 2
+BOSS = Jefe
+MEETING = Reunión
+SALARY = Sueldo
+REPORT = Informe
+FOLDER = Carpeta
+STAPLER = Grapadora
+DEADLINE = Plazo
+OFFICE = Oficina
+COLLEAGUE = Someone you work with
+
+# 33 | Wild animals | 2
+TIGER = Tigre
+WOLF = Lobo
+FOX = Zorro
+MONKEY = Mono
+GIRAFFE = Animal with a very long neck
+ZEBRA = Cebra
+SNAKE = Serpiente
+ELEPHANT = Animal with a trunk
+DEER = Ciervo
+
+# 34 | Birds and insects | 2
+EAGLE = Águila
+OWL = Búho
+PARROT = A bird that can copy words
+SWAN = Cisne
+SPIDER = Araña
+FLY = Mosca
+BUTTERFLY = Mariposa
+WASP = Avispa
+FEATHER = Pluma
+
+# 35 | Sea life | 2
+WHALE = Ballena
+SHARK = Tiburón
+DOLPHIN = Delfín
+OCTOPUS = Animal with eight arms
+CRAB = Cangrejo
+SEAL = Foca
+TUNA = Atún
+SALMON = Salmón
+JELLYFISH = Medusa
+
+# 36 | Housework | 2
+IRON = Plancha
+SWEEP = Barrer
+DUST = Quitar el polvo
+TIDY = Ordenar
+WASH = Lavar
+BROOM = Escoba
+MOP = Fregona
+LAUNDRY = Clothes that need washing
+BUCKET = Cubo
+
+# 37 | Tools | 2
+HAMMER = Martillo
+NAIL = Clavo
+SCREW = Tornillo
+DRILL = Taladro
+SAW = Sierra
+LADDER = Escalera de mano
+PAINT = Pintura
+BRUSH = Pincel o brocha
+TOOLBOX = A box where you keep your tools
+
+# 38 | Restaurant | 2
+MENU = Carta
+BILL = Cuenta (para pagar)
+TIP = Money you leave for the waiter
+STARTER = Entrante
+DESSERT = Postre
+ORDER = Pedir
+SPICY = Picante
+DELICIOUS = Very tasty
+TABLE = Mesa
+
+# 39 | Money matters | 2
+MONEY = Dinero
+SAVE = Ahorrar
+SPEND = Gastar
+LEND = Prestar
+BORROW = Pedir prestado
+DEBT = Deuda
+BANK = Banco
+LOAN = Préstamo
+TAX = Impuesto
+
+# 40 | Phones | 2
+PHONE = Teléfono
+MESSAGE = Mensaje
+CALL = Llamada
+CHARGER = Cargador
+BATTERY = It needs charging every day
+SIGNAL = Cobertura
+APP = A program on your phone
+CONTACT = Someone saved on your phone
+SELFIE = A photo you take of yourself
+
+# 41 | Abstract ideas | 3
+TRUTH = The opposite of a lie
+PEACE = A time without war
+LUCK = Something good that happens by chance
+DREAM = What you see when you sleep
+HOPE = The feeling that something good will happen
+POWER = The ability to control people or things
+DOUBT = A feeling of not being sure
+WISDOM = Knowledge and good judgement
+FREEDOM = Being free to do what you want
+
+# 42 | Crime | 3
+THIEF = Someone who steals
+JUDGE = The person in charge of a trial
+PRISON = Where criminals are kept
+WITNESS = Someone who sees a crime
+CLUE = A piece of evidence that helps solve a mystery
+GUILTY = Responsible for a crime
+ARREST = What the police do when they catch someone
+VICTIM = Someone who suffers because of a crime
+TRIAL = When a court decides if someone is guilty
+
+# 43 | Politics | 3
+VOTE = What you do in an election
+ELECTION = A day when people choose their leaders
+MAYOR = The head of a town or city
+LAW = A rule made by the government
+KING = A male monarch
+QUEEN = A female monarch
+CITIZEN = A person who belongs to a country
+PARTY = A political group
+STRIKE = When workers stop working as a protest
+
+# 44 | Science | 3
+ATOM = The smallest unit of a chemical element
+PLANET = Earth, Mars or Jupiter
+GRAVITY = The force that makes things fall
+CELL = The smallest unit of life
+GENE = It decides the colour of your eyes
+ENERGY = Power from electricity, the sun or fuel
+GALAXY = A huge group of stars, like the Milky Way
+THEORY = An idea that tries to explain something
+LAB = Short word for a laboratory
+
+# 45 | Literature | 3
+NOVEL = A long story in a book
+POEM = A piece of writing with rhythm, often with rhyme
+PLOT = The events of a story
+AUTHOR = The person who writes a book
+CHAPTER = One part of a book
+HERO = The main good character
+READER = Someone who reads
+TALE = A traditional story
+ENDING = How a story finishes
+
+# 46 | Business | 3
+PROFIT = Money you make after paying costs
+CUSTOMER = Someone who buys from a shop
+BRAND = The name of a company's products
+FACTORY = A building where things are made
+INVOICE = A document asking for payment
+TRADE = Buying and selling between countries
+BUDGET = A plan for how to spend money
+SHARE = A small part of a company you can buy
+EXPORT = Sell goods to another country
+
+# 47 | The news | 3
+HEADLINE = The title of a news story
+REPORTER = A journalist who finds out the news
+ARTICLE = A piece of writing in a newspaper
+EDITOR = The person in charge of a newspaper
+MEDIA = Newspapers, TV and radio together
+LIVE = Broadcast as it happens
+PODCAST = A radio-style show you download
+REVIEW = An opinion about a book or a film
+SOURCE = Where information comes from
+
+# 48 | Personality | 3
+HONEST = Never tells lies
+STUBBORN = Never changes their mind
+GENEROUS = Happy to give things to others
+SHY = Nervous with people you don't know
+LAZY = Doesn't like working
+BRAVE = Not afraid of danger
+PATIENT = Can wait calmly
+POLITE = Has good manners
+SELFISH = Only thinks about themselves
+
+# 49 | On the farm | 3
+HARVEST = Collecting the crops
+TRACTOR = A farm vehicle
+WHEAT = Grain used to make bread
+BARN = A large farm building for animals or hay
+HAY = Dry grass used to feed animals
+HERD = A group of cows
+HONEY = Sweet food made by bees
+MUD = Wet earth
+SCARECROW = A figure that frightens birds away
+
+# 50 | The sea | 3
+WAVE = Moving water on the surface of the sea
+TIDE = The rise and fall of the sea
+SHORE = The land along the edge of the sea
+HARBOUR = A safe place where ships stay
+ANCHOR = It stops a ship from moving
+SAILOR = Someone who works on a ship
+CLIFF = A high, steep rock by the sea
+SHELL = The hard outer part of a sea creature
+LIGHTHOUSE = A tower that warns ships with its light
+
+# 51 | Relationships | 3
+FRIENDSHIP = A relationship between friends
+DATE = A romantic meeting
+WEDDING = A marriage ceremony
+HONEYMOON = A holiday after a wedding
+DIVORCE = The legal end of a marriage
+ARGUE = Disagree angrily
+TRUST = Believe that someone is honest
+COUPLE = Two people in a relationship
+ENGAGED = Promised to marry
+
+# 52 | Technology | 3
+ROBOT = A machine that works by itself
+HACKER = Someone who breaks into computers
+DATA = Information stored on a computer
+CODE = Instructions for a computer
+DEVICE = A machine or tool, like a phone
+UPDATE = A newer version of software
+WIRELESS = Without cables
+SERVER = A computer that stores websites
+SENSOR = It detects heat, light or movement
+
+# 53 | Art | 3
+PAINTING = A picture made with paint
+STATUE = A figure made of stone or metal
+PORTRAIT = A picture of a person
+GALLERY = A place where art is shown
+CANVAS = Cloth that artists paint on
+SCULPTOR = An artist who makes statues
+MUSEUM = A building where old or valuable things are shown
+CASTLE = A large fortified building
+RUINS = What is left of an old building
+
+# 54 | Environment | 3
+POLLUTION = Dirty air or water
+RECYCLE = Use again
+CLIMATE = The usual weather of a place
+DROUGHT = A long time without rain
+FLOOD = Too much water covering the land
+WASTE = Rubbish
+PLASTIC = A material that is bad for the oceans
+SOLAR = Using energy from the sun
+SPECIES = A type of animal or plant
+
+# 55 | Idioms | 3
+CAKE = Easy as a piece of ...
+STRAW = The last ... is the final problem
+LEG = Break a ... means good luck
+ICE = Break the ... to start a conversation
+MOON = Once in a blue ...
+NAIL = Hit the ... on the head
+SHEEP = The black ... of the family
+CLOUD = On ... nine means very happy
+TOWEL = Throw in the ... means give up
+
+# 56 | Phrasal verbs | 3
+THROUGH = Get ... means survive a hard time
+OFF = Turn ... means switch off
+OUT = Find ... means discover
+AWAY = Throw ... means put in the bin
+BACK = Come ... means return
+OVER = Get ... means recover from
+DOWN = Calm ... means relax
+INTO = Run ... means meet by chance
+AFTER = Look ... means take care of
+
+# 57 | Irregular verbs | 3
+WENT = Past of go
+SEEN = Participle of see
+TAUGHT = Past of teach
+BOUGHT = Past of buy
+WRITTEN = Participle of write
+FLEW = Past of fly
+SWUM = Participle of swim
+CAUGHT = Past of catch
+FORGOTTEN = Participle of forget
+
+# 58 | Opposites, advanced | 3
+GUILTY = Opposite of innocent
+ANCIENT = Opposite of modern
+ASLEEP = Opposite of awake
+VICTORY = Opposite of defeat
+SHALLOW = Opposite of deep
+NARROW = Opposite of wide
+GENEROUS = Opposite of mean
+ROUGH = Opposite of smooth
+FORBIDDEN = Opposite of allowed
+
+# 59 | Weather words | 3
+DRIZZLE = Light, fine rain
+HAIL = Small balls of ice that fall from the sky
+THUNDER = The loud noise after lightning
+RAINBOW = Seven colours in the sky after rain
+FROST = Thin ice on the ground on a cold morning
+BREEZE = A gentle wind
+HEATWAVE = A period of very hot weather
+FORECAST = A prediction of the weather
+HUMID = Hot and wet air
+
+# 60 | The great duck | 3
+DUCKLING = A baby duck
+QUACK = The sound a duck makes
+POND = A small area of still water where ducks swim
+FEATHER = Ducks are covered in these
+BEAK = A duck's hard mouth
+WING = A duck uses it to fly
+NEST = Where a bird lays its eggs
+SWIM = What a duck does in the water
+WADDLE = The way a duck walks

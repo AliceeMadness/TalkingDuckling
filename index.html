@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Talking Duckling</title>
+  <meta name="description" content="Learn English by playing: vocabulary, phrasal verbs, grammar and crosswords.">
+  <meta name="theme-color" content="#1f5f7a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Duckling">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="icon" href="assets/img/duckling.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#/">
+      <img src="assets/img/duckling.svg" alt="" width="36" height="36">
+      <span>The Talking Duckling</span>
+    </a>
+    <div class="header-end">
+      <nav aria-label="Game modes">
+        <a href="#/vocabulary">Vocabulary</a>
+        <a href="#/verbs">Verbs</a>
+        <a href="#/grammar">Grammar</a>
+        <a href="#/crosswords">Crosswords</a>
+        <a href="#/exam">Don't Forget</a>
+        <a href="#/spelling">Tricky Spelling</a>
+        <a id="nav-duck-tiles" href="#/duck-tiles">Duck Tiles</a>
+        <a id="nav-collection" href="#/collection">My collection</a>
+        <a href="#/song-writer">Song Writer</a>
+      </nav>
+      <div class="profile-menu">
+        <button id="profile-chip" class="profile-chip" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="profile-dropdown" title="Profile menu" hidden></button>
+        <div id="profile-dropdown" class="profile-dropdown" hidden>
+          <a href="#/profile">Profile</a>
+          <a href="#/achievements">Achievements</a>
+          <a href="#/switch-profile">Switch profile</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="page-layout">
+    <aside id="panel-progress" class="side-panel" hidden></aside>
+    <div id="app" tabindex="-1">
+      <p class="loading">Loading…</p>
+    </div>
+    <aside id="panel-daily" class="side-panel daily-panel" hidden></aside>
+  </main>
+  <div id="achievement-toasts" class="achievement-toasts" role="status" aria-live="polite"></div>
+  <noscript><p class="loading">This website needs JavaScript to work.</p></noscript>
+</body>
+</html>

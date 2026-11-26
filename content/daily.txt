@@ -1,0 +1,318 @@
+// Word of the day. Each line: «English | definition in English | Spanish translation».
+// Useful words that Spanish speakers don't usually learn at school.
+
+# Words
+// Everyday life
+cosy | Warm, comfortable and relaxing | acogedor
+errand | A short trip to do a small job, like buying something | recado
+chore | A boring job you have to do at home | tarea doméstica
+leftovers | Food that remains after a meal | sobras
+snack | A small amount of food eaten between meals | tentempié
+nap | A short sleep during the day | siesta
+hangover | The headache and sickness after drinking too much alcohol | resaca
+commute | The journey to and from work every day | trayecto al trabajo
+bargain | Something bought for much less than its usual price | ganga
+receipt | A piece of paper that shows you have paid | recibo, tique
+queue | A line of people waiting for something | cola
+overdraft | Money you owe the bank when your account is below zero | descubierto
+landlord | A person who rents a house or flat to someone | casero
+flatmate | A person you share a flat with | compañero de piso
+neighbourhood | The area of a town where you live | barrio
+doorstep | The step in front of the door of a house | umbral, puerta de casa
+drawer | A box in a piece of furniture that slides in and out | cajón
+blanket | A thick cover that keeps you warm in bed | manta
+kettle | A container for boiling water | hervidor
+mug | A large cup with straight sides | taza grande
+tap | The thing you turn to get water from a pipe | grifo
+plug | The part of a cable you push into the wall | enchufe (clavija)
+rubbish | Things you throw away | basura
+dustbin | A large container for rubbish | cubo de basura
+brolly | An informal British word for umbrella | paraguas
+loo | An informal British word for toilet | váter
+quid | An informal British word for a pound | libra (dinero)
+fortnight | A period of two weeks | quincena
+weekday | Any day from Monday to Friday | día laborable
+bedtime | The time when you usually go to bed | hora de dormir
+// People
+sibling | A brother or a sister | hermano o hermana
+toddler | A small child who is learning to walk | niño pequeño
+newlyweds | A couple who have just got married | recién casados
+acquaintance | A person you know a little but not well | conocido
+stranger | A person you don't know | desconocido
+bystander | A person who sees something happen but doesn't take part | transeúnte, testigo
+crowd | A large group of people together | multitud
+bully | A person who hurts or frightens weaker people | abusón, matón
+nerd | A person who is very interested in technical or academic things | empollón, friki
+couch potato | A person who watches a lot of TV and doesn't exercise | vago de sofá
+know-it-all | A person who acts as if they know everything | sabelotodo
+night owl | A person who likes staying up late | ave nocturna
+early bird | A person who gets up early | madrugador
+busybody | A person who is too interested in other people's lives | entrometido, cotilla
+role model | A person others admire and try to copy | modelo a seguir
+grumpy | Bad-tempered and easily annoyed | gruñón
+clumsy | Often dropping or breaking things | torpe
+tipsy | Slightly drunk | achispado
+stingy | Not generous with money | tacaño
+bossy | Always telling other people what to do | mandón
+nosy | Too interested in other people's private lives | cotilla
+cheeky | Rude in a funny or charming way | descarado
+gullible | Easily tricked into believing things | crédulo
+witty | Clever and funny with words | ingenioso
+down-to-earth | Practical and sensible, without pretending | con los pies en la tierra
+outgoing | Friendly and happy to meet new people | extrovertido
+reliable | Someone you can trust to do what they say | fiable
+moody | Often changing from happy to sad or angry | de humor cambiante
+picky | Difficult to please, especially with food | quisquilloso
+// Feelings
+thrilled | Extremely happy and excited | encantado, emocionadísimo
+homesick | Sad because you are far from home | con morriña
+upset | Unhappy or worried because something bad happened | disgustado
+fed up | Annoyed and bored with a situation | harto
+overwhelmed | Feeling there is too much to deal with | abrumado
+puzzled | Confused because you don't understand something | desconcertado
+relieved | Happy because something bad didn't happen | aliviado
+ashamed | Feeling bad because you did something wrong | avergonzado
+grateful | Feeling thankful | agradecido
+heartbroken | Extremely sad, often because of love | con el corazón roto
+startled | Suddenly surprised or frightened | sobresaltado
+cranky | Tired and easily annoyed | malhumorado
+gloomy | Sad and without hope | sombrío, abatido
+cheerful | Happy and positive | alegre
+content | Happy and satisfied | satisfecho
+wistful | Sadly thinking about something you can't have | nostálgico
+smitten | Suddenly in love | prendado
+// Verbs
+whisper | Speak very quietly | susurrar
+mumble | Speak quietly and unclearly | murmurar, farfullar
+shout | Speak very loudly | gritar
+giggle | Laugh in a silly, nervous way | reírse tontamente
+sigh | Breathe out loudly to show you are sad or tired | suspirar
+yawn | Open your mouth wide when you are tired | bostezar
+sneeze | Air comes out of your nose suddenly, as when you have a cold | estornudar
+shiver | Shake because you are cold or afraid | tiritar
+blink | Close and open your eyes quickly | parpadear
+stare | Look at something for a long time | mirar fijamente
+glance | Look at something quickly | echar un vistazo
+nod | Move your head up and down to say yes | asentir con la cabeza
+shrug | Lift your shoulders to show you don't know or care | encogerse de hombros
+frown | Move your eyebrows together because you are angry or worried | fruncir el ceño
+wink | Close one eye quickly as a signal | guiñar un ojo
+hug | Put your arms around someone | abrazar
+tickle | Touch someone to make them laugh | hacer cosquillas
+stumble | Almost fall while walking | tropezar
+wander | Walk slowly with no clear direction | deambular
+rush | Move or do something very quickly | ir con prisas
+stroll | Walk slowly for pleasure | pasear
+sneak | Go somewhere quietly so nobody sees you | escabullirse
+grab | Take something quickly and roughly | agarrar
+squeeze | Press something firmly | apretar, exprimir
+pour | Make a liquid flow from a container | servir (un líquido), verter
+stir | Mix a liquid with a spoon | remover
+chop | Cut into pieces | picar, trocear
+spill | Accidentally make a liquid fall | derramar
+soak | Make something completely wet | empapar
+wrap | Cover something in paper or cloth | envolver
+borrow | Take something that you will give back | pedir prestado
+owe | Have to pay money back | deber (dinero)
+afford | Have enough money to buy something | permitirse
+bother | Annoy or disturb someone | molestar
+cheat | Act dishonestly to win | hacer trampa
+blame | Say someone is responsible for something bad | culpar
+brag | Talk proudly about yourself | fanfarronear
+complain | Say you are not happy about something | quejarse
+gossip | Talk about other people's private lives | cotillear
+pretend | Act as if something is true when it isn't | fingir
+procrastinate | Delay doing something you should do | procrastinar
+cuddle | Hold someone close to show love | acurrucarse, achuchar
+overthink | Think about something too much | darle demasiadas vueltas
+binge-watch | Watch many episodes of a series one after another | ver series en maratón
+// Food and drink
+crumb | A very small piece of bread or cake | miga
+dough | A mixture of flour and water for making bread | masa
+toast | Bread made brown and crisp with heat | tostada
+porridge | A hot breakfast made of oats and milk | gachas de avena
+gravy | A sauce made from meat juices | salsa de carne
+stew | Meat and vegetables cooked slowly in liquid | guiso
+crisp | Thin, dry and easy to break | crujiente
+greasy | Covered in or full of oil | grasiento
+bland | Without much flavour | soso
+sip | Drink a very small amount | sorbo
+bite | A small piece of food taken with your teeth | bocado
+appetiser | A small amount of food before the main meal | aperitivo
+takeaway | Food bought in a restaurant to eat at home | comida para llevar
+brunch | A meal that combines breakfast and lunch | brunch
+// Nature and weather
+puddle | A small pool of rainwater on the ground | charco
+drizzle | Light rain in very small drops | llovizna
+breeze | A light, gentle wind | brisa
+sunrise | The time when the sun appears in the morning | amanecer
+sunset | The time when the sun disappears in the evening | atardecer
+dawn | The first light of the day | alba
+dusk | The time when it starts to get dark | anochecer
+meadow | A field with grass and wild flowers | prado
+pebble | A small, smooth stone | guijarro
+cliff | A high, steep rock, often by the sea | acantilado
+shore | The land along the edge of the sea or a lake | orilla
+stream | A small river | arroyo
+pond | A small area of still water | estanque
+mist | A thin cloud near the ground | neblina
+frost | Thin white ice on the ground on cold mornings | escarcha
+thunderstorm | A storm with thunder and lightning | tormenta eléctrica
+heatwave | A period of unusually hot weather | ola de calor
+blizzard | A storm with a lot of snow and strong wind | ventisca
+seagull | A white and grey bird that lives by the sea | gaviota
+squirrel | A small animal with a bushy tail that climbs trees | ardilla
+hedgehog | A small animal covered in spikes | erizo
+owl | A bird that hunts at night | búho
+duckling | A baby duck | patito
+beetle | An insect with a hard shell | escarabajo
+// Objects and places
+gadget | A small, clever device | artilugio
+scissors | A tool with two blades for cutting | tijeras
+tweezers | A small tool for picking up tiny things | pinzas
+ladder | A tool with steps for climbing | escalera de mano
+torch | A small electric light you carry | linterna
+backpack | A bag you carry on your back | mochila
+wardrobe | A tall cupboard for clothes | armario
+cupboard | A piece of furniture with shelves and a door | armario (de cocina)
+attic | A room just below the roof of a house | desván
+basement | A room below the ground floor | sótano
+driveway | A private road from the street to a house | entrada para coches
+roundabout | A circular junction where cars go round | rotonda
+pavement | The path for walking at the side of a road | acera
+lorry | A large vehicle for carrying goods | camión
+pram | A small vehicle for a baby, pushed by an adult | carrito de bebé
+bookmark | Something that marks your page in a book | marcapáginas
+keyring | A ring for keeping keys together | llavero
+// Abstract and useful
+hindsight | Understanding a situation only after it has happened | retrospectiva
+nuance | A very small difference in meaning or colour | matiz
+loophole | A mistake in a law that lets people avoid it | resquicio legal
+milestone | An important event or stage in a process | hito
+outcome | The result of an action | resultado
+setback | Something that delays progress | revés, contratiempo
+shortcut | A quicker way to go somewhere or do something | atajo
+deadline | The time by which something must be finished | fecha límite
+drawback | A disadvantage | inconveniente
+breakthrough | An important discovery or development | gran avance
+mindset | A way of thinking | mentalidad
+willpower | The ability to control what you do | fuerza de voluntad
+guesswork | Finding an answer by guessing | conjeturas
+whereabouts | The place where someone or something is | paradero
+aftermath | The period after a bad event | secuelas
+hustle | Busy and noisy activity | ajetreo
+bliss | Perfect happiness | dicha
+serendipity | Finding something good by chance | serendipia
+wanderlust | A strong wish to travel | ganas de viajar
+gibberish | Words that make no sense | galimatías
+jargon | Special words used by a group of professionals | jerga
+tongue-twister | A phrase that is difficult to say quickly | trabalenguas
+// Adjectives
+awkward | Uncomfortable or embarrassing | incómodo
+handy | Useful and easy to use | práctico
+tricky | Difficult and needing care | complicado
+messy | Untidy or dirty | desordenado
+spooky | Strange and a bit frightening | espeluznante
+fancy | Expensive and elegant | elegante, sofisticado
+shabby | Old and in bad condition | desgastado, cutre
+sticky | Made of or covered with something that sticks | pegajoso
+soggy | Wet and soft in an unpleasant way | empapado, blandengue
+hilarious | Extremely funny | divertidísimo
+gorgeous | Very beautiful | precioso
+brand-new | Completely new | nuevo a estrenar
+worn-out | Old and damaged from use; very tired | gastado; agotado
+overrated | Thought to be better than it really is | sobrevalorado
+breathtaking | Extremely beautiful or surprising | impresionante
+mind-blowing | Extremely impressive | alucinante
+mouth-watering | Looking or smelling delicious | que se hace la boca agua
+pointless | Without purpose or meaning | inútil, sin sentido
+tremendous | Very great in amount or level | tremendo
+bewildered | Very confused | desconcertado
+reluctant | Not wanting to do something | reacio
+eager | Wanting to do something very much | ansioso, deseoso
+genuine | Real, not false | auténtico
+thorough | Careful and complete | minucioso
+vague | Not clear or detailed | vago, impreciso
+weird | Very strange | raro
+vivid | Very bright or clear | vívido
+// Fun words
+gobbledygook | Language that is complicated and hard to understand | jerigonza
+hullabaloo | A lot of noise and excitement | alboroto
+kerfuffle | A small fuss or argument | follón
+lollygag | Waste time doing nothing | holgazanear
+shenanigans | Silly or slightly dishonest behaviour | travesuras, chanchullos
+whatchamacallit | A word for a thing whose name you forget | chisme, cosa esa
+higgledy-piggledy | In a messy, disordered way | patas arriba
+flabbergasted | Extremely surprised | estupefacto
+discombobulated | Confused and upset | descolocado
+bamboozle | Trick or confuse someone | embaucar
+snollygoster | A dishonest, clever person, especially a politician | sinvergüenza
+skedaddle | Run away quickly | salir pitando
+doodle | Draw something without thinking, when bored | garabatear
+splash | Hit water so that it flies around | salpicar
+wobble | Move from side to side unsteadily | tambalearse
+fluffy | Soft and light, like feathers | esponjoso
+quack | The sound a duck makes | cuac
+waddle | Walk with short steps from side to side, like a duck | anadear
+
+# Expressions
+break a leg | Good luck! (often said to actors before a show) | ¡mucha suerte! (sobre todo en el teatro)
+piece of cake | Something very easy | pan comido
+it's raining cats and dogs | It's raining very heavily | llueve a cántaros
+under the weather | Feeling a bit ill | pachucho
+once in a blue moon | Very rarely | de higos a brevas
+hit the nail on the head | Say exactly the right thing | dar en el clavo
+the last straw | The final problem that makes you lose patience | la gota que colma el vaso
+cost an arm and a leg | Be very expensive | costar un ojo de la cara
+pull someone's leg | Joke with someone, making them believe something false | tomar el pelo
+spill the beans | Tell a secret | irse de la lengua
+let the cat out of the bag | Reveal a secret by mistake | descubrir el pastel
+beat around the bush | Avoid talking about the main topic | irse por las ramas
+bite the bullet | Do something difficult that you've been avoiding | hacer de tripas corazón
+call it a day | Stop working on something | dejarlo por hoy
+cut corners | Do something badly to save time or money | hacer las cosas a medias
+get out of hand | Become impossible to control | írsele de las manos
+hang in there | Don't give up | aguanta, no te rindas
+it's not rocket science | It isn't difficult | no es tan complicado
+miss the boat | Lose an opportunity | perder el tren
+no pain, no gain | You must work hard to get results | sin esfuerzo no hay recompensa
+on cloud nine | Extremely happy | en el séptimo cielo
+on the fence | Undecided | indeciso
+see eye to eye | Agree with someone | estar de acuerdo
+so far so good | Everything is fine until now | de momento, todo bien
+the ball is in your court | It's your decision now | la pelota está en tu tejado
+time flies | Time passes very quickly | el tiempo vuela
+to make matters worse | Making a bad situation even worse | para colmo
+when pigs fly | Never | cuando las ranas críen pelo
+your guess is as good as mine | I don't know either | ni idea, sé lo mismo que tú
+better late than never | It's better to do something late than not at all | más vale tarde que nunca
+every cloud has a silver lining | Every bad situation has something good | no hay mal que por bien no venga
+the early bird catches the worm | People who start early get the best results | a quien madruga, Dios le ayuda
+kill two birds with one stone | Do two things with one action | matar dos pájaros de un tiro
+don't count your chickens before they hatch | Don't be sure of success too soon | no vendas la piel del oso antes de cazarlo
+actions speak louder than words | What you do is more important than what you say | obras son amores, que no buenas razones
+the grass is always greener on the other side | Other people's situations always seem better | nadie está contento con lo que tiene
+curiosity killed the cat | Being too curious can get you into trouble | la curiosidad mató al gato
+easy come, easy go | Things that are easy to get are easy to lose | lo que fácil viene, fácil se va
+a blessing in disguise | Something that seems bad but is good in the end | no hay mal que por bien no venga
+break the ice | Start a conversation in an uncomfortable situation | romper el hielo
+by the skin of your teeth | Only just | por los pelos
+cry over spilt milk | Complain about something that can't be changed | llorar sobre la leche derramada
+feel like a fish out of water | Feel uncomfortable in a new situation | sentirse como pez fuera del agua
+get cold feet | Become nervous and want to cancel a plan | echarse atrás por miedo
+go the extra mile | Make more effort than expected | hacer un esfuerzo extra
+have a sweet tooth | Love sweet food | ser goloso
+in hot water | In trouble | en apuros
+keep your chin up | Stay positive | ánimo, no te vengas abajo
+let sleeping dogs lie | Don't talk about an old problem | mejor no remover el asunto
+out of the blue | Suddenly and unexpectedly | de repente, sin avisar
+sit on the fence | Not choose a side | nadar entre dos aguas
+take it with a pinch of salt | Don't believe it completely | cogerlo con pinzas
+the elephant in the room | An obvious problem nobody wants to talk about | el tema tabú evidente
+throw in the towel | Give up | tirar la toalla
+up in the air | Not decided yet | en el aire
+a penny for your thoughts | What are you thinking about? | ¿en qué piensas?
+go Dutch | Each person pays for their own meal | pagar a escote
+add insult to injury | Make a bad situation worse | echar sal en la herida
+it takes two to tango | Both people are responsible | dos no discuten si uno no quiere
+like water off a duck's back | Criticism that has no effect on someone | como quien oye llover

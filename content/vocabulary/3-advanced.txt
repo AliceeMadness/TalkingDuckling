@@ -1,0 +1,401 @@
+# The sea and the coast | 3
+## On the coast
+el mar = sea
+el océano = ocean
+la ola = wave
+la marea = tide
+la arena = sand
+la orilla = shore
+el acantilado = cliff
+el puerto = harbour / harbor / port
+el faro = lighthouse
+la bahía = bay
+el muelle = pier / dock
+la concha = shell / seashell
+el ancla = anchor
+la vela = sail
+el velero = sailing boat / sailboat
+el marinero = sailor
+el naufragio = shipwreck
+la tripulación = crew
+## Sailing and fishing
+la red (de pesca) = net
+el anzuelo = hook
+la caña de pescar = fishing rod
+el cebo = bait
+la cubierta = deck
+el remo = oar
+remar = row
+navegar = sail
+hundirse = sink
+flotar = float
+bucear = dive
+el submarinismo = scuba diving
+el salvavidas = lifeguard
+el chaleco salvavidas = life jacket
+la corriente = current
+la tormenta en el mar = storm at sea
+el mareo = seasickness
+la isla desierta = desert island
+
+# The countryside | 3
+## Rural life
+el pueblo (rural) = village
+el granjero = farmer
+la cosecha = harvest / crop
+el trigo = wheat
+la cebada = barley
+el tractor = tractor
+el establo = stable / barn
+el granero = barn
+el pajar = hayloft
+la paja = straw
+el heno = hay
+el rebaño = flock / herd
+el pastor = shepherd
+el viñedo = vineyard
+el pozo = well
+el molino = mill / windmill
+el camino = path / track
+la cerca = fence
+## Tools and the land
+la azada = hoe
+la horca = pitchfork
+el arado = plough / plow
+el abono = fertiliser / fertilizer
+el riego = irrigation
+sembrar = sow
+cosechar = harvest
+ordeñar = milk
+el barro = mud
+el surco = furrow
+la colmena = beehive / hive
+la miel = honey
+la huerta = orchard / vegetable garden
+la carretilla = wheelbarrow
+la granja de animales = livestock farm
+el ganado = cattle / livestock
+el espantapájaros = scarecrow
+el estiércol = manure
+
+# Science and technology | 3
+## Science
+la ciencia = science
+el experimento = experiment
+el laboratorio = laboratory / lab
+la investigación = research
+el descubrimiento = discovery
+el invento = invention
+la teoría = theory
+la prueba (evidencia) = evidence / proof
+el átomo = atom
+la molécula = molecule
+la célula = cell
+el gen = gene
+la energía = energy
+la gravedad = gravity
+el planeta = planet
+la galaxia = galaxy
+el universo = universe
+el telescopio = telescope
+el microscopio = microscope
+## Modern technology
+la tecnología = technology
+la inteligencia artificial = artificial intelligence / AI
+el robot = robot
+el algoritmo = algorithm
+los datos = data
+la nube (informática) = cloud
+el servidor = server
+la ciberseguridad = cybersecurity
+el pirata informático = hacker
+el virus informático = computer virus
+la actualización = update
+la realidad virtual = virtual reality
+la impresora 3D = 3D printer
+el dispositivo = device
+inalámbrico = wireless
+el sensor = sensor
+el satélite = satellite
+el código = code
+programar = program / code
+
+# Politics and society | 3
+## Politics
+la política = politics
+el político = politician
+el gobierno = government
+el presidente = president
+el primer ministro = prime minister
+el parlamento = parliament
+el partido político = political party
+las elecciones = election / elections
+votar = vote
+el voto = vote
+el ciudadano = citizen
+la ley = law
+la democracia = democracy
+la dictadura = dictatorship
+el rey = king
+la reina = queen
+el alcalde = mayor
+la campaña = campaign
+## Society
+la sociedad = society
+la pobreza = poverty
+la riqueza = wealth
+la igualdad = equality
+la desigualdad = inequality
+los derechos humanos = human rights
+la libertad = freedom
+la manifestación = demonstration / protest
+la huelga = strike
+el sindicato = trade union / labor union
+la inmigración = immigration
+el inmigrante = immigrant
+el refugiado = refugee
+la población = population
+el voluntario = volunteer
+la ONG = NGO / charity
+la discriminación = discrimination
+la solidaridad = solidarity
+
+# Crime and justice | 3
+## Crime
+el delito = crime
+el delincuente = criminal
+el ladrón = thief
+el robo = robbery / theft
+el atraco = hold-up / robbery
+el asesinato = murder
+el asesino = murderer
+el secuestro = kidnapping
+el fraude = fraud
+el soborno = bribe
+la estafa = scam / swindle
+el carterista = pickpocket
+el vandalismo = vandalism
+la víctima = victim
+el testigo = witness
+la pista = clue
+la huella dactilar = fingerprint
+el arma = weapon
+## Justice
+la justicia = justice
+el juez = judge
+el juicio = trial
+el tribunal = court
+el jurado = jury
+el abogado defensor = defence lawyer / defense attorney
+el fiscal = prosecutor
+el acusado = defendant / the accused
+culpable = guilty
+inocente = innocent
+la sentencia = sentence
+la cárcel = prison / jail
+la multa (judicial) = fine
+detener = arrest
+la denuncia = report / complaint
+demandar = sue
+la fianza = bail
+la condena = conviction / sentence
+
+# Business and the economy | 3
+## The economy
+la economía = economy
+el mercado (económico) = market
+la inflación = inflation
+la crisis = crisis
+el impuesto = tax
+el presupuesto = budget
+el beneficio = profit
+la pérdida = loss
+la inversión = investment
+invertir = invest
+el préstamo = loan
+la hipoteca = mortgage
+el interés = interest
+la bolsa (de valores) = stock market / stock exchange
+la acción (bolsa) = share / stock
+el crecimiento = growth
+la recesión = recession
+el PIB = GDP
+## Business
+el negocio = business
+el empresario = businessman / businesswoman / entrepreneur
+el cliente = customer / client
+el proveedor = supplier
+el producto = product
+la marca = brand
+la publicidad = advertising
+las ventas = sales
+el comercio = trade
+exportar = export
+importar = import
+la factura = invoice
+el plazo = deadline
+la junta directiva = board of directors / board
+el accionista = shareholder
+la fábrica = factory
+la sucursal = branch
+negociar = negotiate
+
+# Media and news | 3
+## The press
+los medios de comunicación = media / the media
+el periódico = newspaper
+la revista = magazine
+el titular = headline
+el artículo = article
+la portada = front page / cover
+el reportero = reporter
+la entrevista (prensa) = interview
+la rueda de prensa = press conference
+la noticia de última hora = breaking news
+el editor = editor
+la columna = column
+la crítica = review
+la fuente = source
+el bulo = fake news / hoax
+la censura = censorship
+el suscriptor = subscriber
+la audiencia = audience / ratings
+## Radio, TV and online
+la emisora = radio station
+el canal = channel
+el presentador = presenter / host
+el locutor = announcer / newsreader
+en directo = live
+la retransmisión = broadcast
+el pódcast = podcast
+el bloguero = blogger
+el influencer = influencer
+viral = viral
+el comentario = comment
+la suscripción = subscription
+el algoritmo (redes) = algorithm
+la tendencia = trend
+el vídeo = video
+grabar = record
+emitir = broadcast
+el espectador = viewer
+
+# Arts and literature | 3
+## Literature
+la literatura = literature
+la novela = novel
+el cuento = short story / tale
+la poesía = poetry
+el poema = poem
+el poeta = poet
+el autor = author
+el personaje = character
+la trama = plot
+el capítulo = chapter
+la página = page
+el lector = reader
+el narrador = narrator
+el protagonista = main character / protagonist
+el final = ending
+la biografía = biography
+la editorial = publisher
+la obra maestra = masterpiece
+## Art and heritage
+el arte (bellas artes) = art
+el cuadro (pintura) = painting
+el escultor = sculptor
+la escultura = sculpture
+el retrato = portrait
+el paisaje (pintura) = landscape
+la exposición = exhibition
+la galería = gallery
+el pincel = brush / paintbrush
+el lienzo = canvas
+el museo de arte = art museum / art gallery
+el patrimonio = heritage
+el castillo = castle
+la catedral = cathedral
+el monumento = monument
+las ruinas = ruins
+el palacio = palace
+la estatua = statue
+
+# Abstract ideas | 3
+## Thinking and deciding
+la idea = idea
+la opinión = opinion
+el pensamiento = thought
+la razón = reason
+la duda = doubt
+la decisión = decision
+la elección = choice
+la memoria = memory
+el recuerdo = memory
+la imaginación = imagination
+el conocimiento = knowledge
+la sabiduría = wisdom
+la creencia = belief
+el objetivo = goal / aim
+el sueño (deseo) = dream
+el plan = plan
+la solución = solution
+el problema = problem
+## Concepts
+la verdad = truth
+la mentira = lie
+la realidad = reality
+la belleza = beauty
+la paz = peace
+la guerra = war
+el poder = power
+el éxito = success
+el fracaso = failure
+el riesgo = risk
+la oportunidad = opportunity / chance
+la suerte = luck
+el destino = fate / destiny
+la ventaja = advantage
+la desventaja = disadvantage
+el cambio (transformación) = change
+el futuro = future
+el pasado = past
+
+# People and relationships | 3
+## Describing people
+el carácter = character / personality
+ambicioso = ambitious
+cariñoso = affectionate / loving
+cabezota = stubborn
+creído = big-headed / conceited
+despistado = absent-minded / scatterbrained
+gracioso = funny / witty
+honrado = honest
+mentiroso = liar
+optimista = optimistic
+pesimista = pessimistic
+paciente = patient
+impaciente = impatient
+sensato = sensible
+sensible = sensitive
+tacaño = mean / stingy
+terco = obstinate / stubborn
+vago = lazy
+## Relationships
+la relación = relationship
+la amistad = friendship
+el conocido = acquaintance
+la cita (romántica) = date
+salir con alguien = go out with someone / date someone
+el compromiso = engagement
+prometerse = get engaged
+casarse = get married / marry
+divorciarse = get divorced
+separarse = separate / split up
+la luna de miel = honeymoon
+el ex = ex
+llevarse bien = get on well / get along
+discutir = argue
+la pelea = fight / argument
+hacer las paces = make up
+el apoyo = support
+confiar = trust

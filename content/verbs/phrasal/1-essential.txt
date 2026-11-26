@@ -1,0 +1,564 @@
+// Phrasal verbs. «# Base verb | level», then «## Lesson», then for each phrasal verb:
+// «phrasal verb = Spanish meaning», followed by at least two sentences:
+// «Sentence with ___ | the phrasal verb in the right form» and «= Spanish translation».
+// The gap holds the whole phrasal verb, so the answer must end with its particle.
+// The wrong options of the easy mode are made automatically with other particles of the verb.
+
+# Get | 1
+## Up, on, off, in, out and back
+get up = levantarse
+I usually ___ at seven o'clock. | get up
+= Normalmente me levanto a las siete.
+She ___ late this morning and missed the bus. | got up
+= Se levantó tarde esta mañana y perdió el autobús.
+get on = subirse (a un autobús, tren o avión)
+We ___ the train in Madrid. | got on
+= Subimos al tren en Madrid.
+Hurry up and ___ the bus! | get on
+= ¡Date prisa y sube al autobús!
+get off = bajarse (de un autobús, tren o avión)
+You have to ___ the bus at the next stop. | get off
+= Tienes que bajarte del autobús en la próxima parada.
+He ___ the plane and called his mother. | got off
+= Se bajó del avión y llamó a su madre.
+get in = subirse (a un coche); entrar
+___ the car, it's starting to rain! | Get in
+= ¡Sube al coche, que empieza a llover!
+The thieves ___ through the kitchen window. | got in
+= Los ladrones entraron por la ventana de la cocina.
+get out = salir; bajarse (de un coche)
+We ___ of the taxi in front of the hotel. | got out
+= Nos bajamos del taxi delante del hotel.
+___ of my room right now! | Get out
+= ¡Sal de mi habitación ahora mismo!
+get back = volver, regresar
+What time did you ___ last night? | get back
+= ¿A qué hora volviste anoche?
+I'll call you when I ___ from work. | get back
+= Te llamaré cuando vuelva del trabajo.
+
+## Getting on with life
+get on with = llevarse bien con
+Do you ___ your sister? | get on with
+= ¿Te llevas bien con tu hermana?
+I don't ___ my new boss. | get on with
+= No me llevo bien con mi nuevo jefe.
+get over = recuperarse de, superar (una ruptura, una enfermedad)
+It took her months to ___ the break-up. | get over
+= Le llevó meses superar la ruptura.
+He's still ___ the flu. | getting over
+= Todavía se está recuperando de la gripe.
+get by = arreglárselas
+I ___ with a little French when I travel. | get by
+= Me las arreglo con un poco de francés cuando viajo.
+It's hard to ___ on such a small salary. | get by
+= Es difícil arreglárselas con un sueldo tan pequeño.
+get away = escaparse
+The robbers ___ in a stolen car. | got away
+= Los ladrones se escaparon en un coche robado.
+We need to ___ for a few days. | get away
+= Necesitamos escaparnos unos días.
+get through = pasar por (un mal momento); conseguir comunicar por teléfono
+I tried to call you, but I couldn't ___. | get through
+= Intenté llamarte, pero no conseguí comunicar.
+We'll ___ this difficult time together. | get through
+= Pasaremos juntos esta época difícil.
+get together = reunirse, quedar
+Let's ___ for lunch next week. | get together
+= Quedemos para comer la semana que viene.
+The whole family ___ at Christmas. | gets together
+= Toda la familia se reúne en Navidad.
+get rid of = deshacerse de
+I need to ___ these old clothes. | get rid of
+= Tengo que deshacerme de esta ropa vieja.
+We finally ___ the mice in the kitchen. | got rid of
+= Por fin nos deshicimos de los ratones de la cocina.
+
+# Go | 1
+## Out, back, on, up and down
+go out = salir (a divertirse)
+Are you ___ tonight? | going out
+= ¿Vas a salir esta noche?
+We ___ for dinner every Friday. | go out
+= Salimos a cenar todos los viernes.
+go back = volver (a un sitio)
+I want to ___ to Japan one day. | go back
+= Quiero volver a Japón algún día.
+She ___ home because she felt ill. | went back
+= Volvió a casa porque se encontraba mal.
+go on = continuar; pasar, ocurrir
+Please ___, I'm listening. | go on
+= Continúa, por favor, te escucho.
+What's ___ here? | going on
+= ¿Qué está pasando aquí?
+go up = subir (precios, cifras)
+Prices have ___ again. | gone up
+= Los precios han vuelto a subir.
+The temperature ___ to forty degrees yesterday. | went up
+= La temperatura subió a cuarenta grados ayer.
+go down = bajar (precios, cifras)
+The number of tourists ___ last year. | went down
+= El número de turistas bajó el año pasado.
+Petrol prices are ___ this month. | going down
+= El precio de la gasolina está bajando este mes.
+go away = irse, marcharse
+___! I'm busy. | Go away
+= ¡Vete! Estoy ocupado.
+We're ___ for the weekend. | going away
+= Nos vamos fuera el fin de semana.
+go ahead = adelante; seguir adelante
+"Can I use your phone?" "Sure, ___." | go ahead
+= —¿Puedo usar tu teléfono? —Claro, adelante.
+The concert will ___ despite the rain. | go ahead
+= El concierto se celebrará a pesar de la lluvia.
+
+## Off, over, through and with
+go off = sonar (una alarma); estropearse (la comida)
+My alarm ___ at six. | went off
+= Mi alarma sonó a las seis.
+This milk has ___. | gone off
+= Esta leche se ha estropeado.
+go over = repasar
+Let's ___ the plan once more. | go over
+= Repasemos el plan una vez más.
+I ___ my notes before the exam. | went over
+= Repasé mis apuntes antes del examen.
+go through = pasar por (una experiencia difícil); revisar
+She ___ a very hard time last year. | went through
+= Pasó por una época muy dura el año pasado.
+The police ___ all his emails. | went through
+= La policía revisó todos sus correos.
+go with = combinar con, ir bien con
+Does this tie ___ my shirt? | go with
+= ¿Esta corbata va con mi camisa?
+Red wine ___ meat. | goes with
+= El vino tinto va bien con la carne.
+go out with = salir con (una pareja)
+How long have you been ___ Tom? | going out with
+= ¿Cuánto tiempo llevas saliendo con Tom?
+She ___ him for two years. | went out with
+= Salió con él durante dos años.
+go without = pasar sin, prescindir de
+I can't ___ coffee in the morning. | go without
+= No puedo pasar sin café por la mañana.
+They ___ food for two days. | went without
+= Estuvieron dos días sin comer.
+
+# Come | 1
+## In, back, on and over
+come in = entrar, pasar
+Please ___ and sit down. | come in
+= Pasa y siéntate, por favor.
+She knocked and ___. | came in
+= Llamó a la puerta y entró.
+come back = volver (aquí)
+When are you ___ from your holiday? | coming back
+= ¿Cuándo vuelves de vacaciones?
+He left and never ___. | came back
+= Se fue y nunca volvió.
+come on = ¡venga!, ¡vamos!
+___, we're going to be late! | Come on
+= ¡Venga, que vamos a llegar tarde!
+___, you can do it! | Come on
+= ¡Vamos, tú puedes!
+come up with = ocurrírsele, idear
+She ___ a brilliant idea. | came up with
+= Se le ocurrió una idea brillante.
+We need to ___ a new name for the shop. | come up with
+= Tenemos que pensar un nombre nuevo para la tienda.
+come across = encontrarse con (por casualidad)
+I ___ some old photos in a drawer. | came across
+= Encontré por casualidad unas fotos viejas en un cajón.
+If you ___ my keys, tell me. | come across
+= Si te encuentras mis llaves, dímelo.
+come over = venir (a casa), pasarse
+Why don't you ___ for dinner on Saturday? | come over
+= ¿Por qué no te pasas a cenar el sábado?
+My friends ___ last night to watch the match. | came over
+= Mis amigos vinieron anoche a ver el partido.
+
+## Out, from, up and down
+come out = salir (a la venta, a la luz)
+Their new album ___ next month. | comes out
+= Su nuevo disco sale el mes que viene.
+The truth always ___ in the end. | comes out
+= La verdad siempre sale a la luz al final.
+come from = ser de, venir de
+Where do you ___? | come from
+= ¿De dónde eres?
+This word ___ Latin. | comes from
+= Esta palabra viene del latín.
+come down with = caer enfermo de, pillar
+I think I'm ___ a cold. | coming down with
+= Creo que estoy pillando un resfriado.
+Half the class ___ the flu. | came down with
+= La mitad de la clase cayó con gripe.
+come along = venir (con alguien), apuntarse
+We're going to the beach. Do you want to ___? | come along
+= Vamos a la playa. ¿Te apuntas?
+My little brother ___ with us to the cinema. | came along
+= Mi hermano pequeño vino con nosotros al cine.
+come up = surgir (un problema, un tema)
+Something important has ___, so I can't go. | come up
+= Ha surgido algo importante, así que no puedo ir.
+Your name ___ in the meeting. | came up
+= Tu nombre salió en la reunión.
+come down = bajar
+Prices will ___ after the summer. | come down
+= Los precios bajarán después del verano.
+___ from that tree right now! | Come down
+= ¡Bájate de ese árbol ahora mismo!
+
+# Look | 1
+## At, for, after, up and out
+look at = mirar
+___ that beautiful bird! | Look at
+= ¡Mira ese pájaro tan bonito!
+Why are you ___ me like that? | looking at
+= ¿Por qué me miras así?
+look for = buscar
+I'm ___ my glasses. Have you seen them? | looking for
+= Estoy buscando mis gafas. ¿Las has visto?
+She's ___ a new job. | looking for
+= Está buscando un trabajo nuevo.
+look after = cuidar
+Can you ___ my cat this weekend? | look after
+= ¿Puedes cuidar de mi gato este fin de semana?
+Grandma ___ us when we were children. | looked after
+= La abuela nos cuidaba cuando éramos niños.
+look up = buscar (en un diccionario, en internet)
+___ the word in the dictionary. | Look up
+= Busca la palabra en el diccionario.
+I ___ the train times online. | looked up
+= Busqué los horarios de los trenes en internet.
+look forward to = tener ganas de
+I'm ___ the holidays. | looking forward to
+= Tengo muchas ganas de que lleguen las vacaciones.
+We ___ hearing from you. | look forward to
+= Esperamos tener noticias suyas.
+look out = ¡cuidado!, estar atento
+___! There's a car coming! | Look out
+= ¡Cuidado! ¡Viene un coche!
+___ for pickpockets on the metro. | Look out
+= Ten cuidado con los carteristas en el metro.
+
+## Into, through, back and around
+look into = investigar, estudiar
+The police are ___ the robbery. | looking into
+= La policía está investigando el robo.
+I'll ___ the problem and call you back. | look into
+= Estudiaré el problema y te vuelvo a llamar.
+look up to = admirar
+She has always ___ her older sister. | looked up to
+= Siempre ha admirado a su hermana mayor.
+Kids often ___ famous footballers. | look up to
+= Los niños suelen admirar a los futbolistas famosos.
+look down on = menospreciar
+He ___ people who didn't go to university. | looks down on
+= Menosprecia a la gente que no fue a la universidad.
+Don't ___ anyone. | look down on
+= No menosprecies a nadie.
+look through = hojear, echar un vistazo
+I ___ the magazine while I waited. | looked through
+= Hojeé la revista mientras esperaba.
+Can you ___ my essay before I send it? | look through
+= ¿Puedes echar un vistazo a mi redacción antes de que la envíe?
+look back = mirar atrás, recordar
+When I ___ on my childhood, I feel happy. | look back
+= Cuando recuerdo mi infancia, me siento feliz.
+Don't ___; think about the future. | look back
+= No mires atrás; piensa en el futuro.
+look around = echar un vistazo (a un lugar), dar una vuelta
+We ___ the old town before lunch. | looked around
+= Dimos una vuelta por el casco antiguo antes de comer.
+"Can I help you?" "No thanks, I'm just ___." | looking around
+= —¿Le puedo ayudar? —No, gracias, solo estoy mirando.
+
+# Take | 1
+## Off, out, up and after
+take off = despegar; quitarse (la ropa)
+The plane ___ at ten o'clock. | took off
+= El avión despegó a las diez.
+Please ___ your shoes before you come in. | take off
+= Por favor, quítate los zapatos antes de entrar.
+take out = sacar
+Can you ___ the rubbish, please? | take out
+= ¿Puedes sacar la basura, por favor?
+She ___ her phone and took a photo. | took out
+= Sacó el móvil e hizo una foto.
+take up = empezar (una afición); ocupar (espacio, tiempo)
+I've ___ yoga this year. | taken up
+= Este año he empezado a hacer yoga.
+This sofa ___ too much space. | takes up
+= Este sofá ocupa demasiado espacio.
+take after = parecerse a (un familiar)
+She ___ her mother: they're both very funny. | takes after
+= Se parece a su madre: las dos son muy graciosas.
+Who do you ___, your mum or your dad? | take after
+= ¿A quién te pareces, a tu madre o a tu padre?
+take back = devolver (a una tienda); retirar (lo dicho)
+I ___ the shoes because they were too small. | took back
+= Devolví los zapatos porque me quedaban pequeños.
+I'm sorry, I ___ what I said. | take back
+= Lo siento, retiro lo que dije.
+take away = llevarse, quitar
+The waiter ___ our plates. | took away
+= El camarero se llevó nuestros platos.
+This pill will ___ the pain. | take away
+= Esta pastilla te quitará el dolor.
+
+## Over, in, on, apart and down
+take over = hacerse cargo, tomar el control
+A big company ___ the little shop. | took over
+= Una gran empresa se hizo con la pequeña tienda.
+Can you ___ while I have a break? | take over
+= ¿Puedes tomar el relevo mientras descanso?
+take in = asimilar; engañar
+I couldn't ___ so much information at once. | take in
+= No pude asimilar tanta información de golpe.
+Don't be ___ by his charm. | taken in
+= No te dejes engañar por su encanto.
+take on = contratar; asumir (trabajo)
+The company is ___ new staff. | taking on
+= La empresa está contratando personal nuevo.
+I've ___ too much work this month. | taken on
+= He asumido demasiado trabajo este mes.
+take apart = desmontar
+He ___ the radio to see how it worked. | took apart
+= Desmontó la radio para ver cómo funcionaba.
+We had to ___ the bed to move it. | take apart
+= Tuvimos que desmontar la cama para moverla.
+take down = apuntar; quitar, descolgar
+The secretary ___ every word. | took down
+= La secretaria apuntó cada palabra.
+It's time to ___ the Christmas decorations. | take down
+= Es hora de quitar los adornos de Navidad.
+
+# Put | 1
+## On, away, down, off and out
+put on = ponerse (ropa); poner (música, la tele)
+___ your coat, it's cold. | Put on
+= Ponte el abrigo, que hace frío.
+She ___ some music and started dancing. | put on
+= Puso música y empezó a bailar.
+put away = guardar (en su sitio)
+___ your toys before dinner. | Put away
+= Guarda tus juguetes antes de cenar.
+I've ___ the shopping. | put away
+= He guardado la compra.
+put down = dejar (sobre algo); colgar (el teléfono)
+He ___ the box on the floor. | put down
+= Dejó la caja en el suelo.
+She ___ the phone and started crying. | put down
+= Colgó el teléfono y se echó a llorar.
+put off = aplazar, posponer
+Don't ___ until tomorrow what you can do today. | put off
+= No dejes para mañana lo que puedas hacer hoy.
+They've ___ the meeting until Friday. | put off
+= Han aplazado la reunión hasta el viernes.
+put out = apagar (un fuego, un cigarrillo)
+The firefighters ___ the fire in an hour. | put out
+= Los bomberos apagaron el fuego en una hora.
+Please ___ your cigarette. | put out
+= Por favor, apaga el cigarrillo.
+put up with = aguantar, soportar
+I can't ___ this noise any longer. | put up with
+= No soporto más este ruido.
+How do you ___ him? | put up with
+= ¿Cómo lo aguantas?
+
+## Up, forward, back, together and in
+put up = colgar (un cartel); alojar (a alguien)
+We ___ some posters in the hall. | put up
+= Colgamos unos carteles en el pasillo.
+My aunt ___ two friends of mine for the weekend. | put up
+= Mi tía alojó a dos amigos míos el fin de semana.
+put forward = proponer
+She ___ an interesting idea at the meeting. | put forward
+= Propuso una idea interesante en la reunión.
+Several names have been ___ for the job. | put forward
+= Se han propuesto varios nombres para el puesto.
+put back = volver a poner en su sitio; retrasar
+___ the book where you found it. | Put back
+= Vuelve a poner el libro donde lo encontraste.
+The flight has been ___ two hours. | put back
+= Han retrasado el vuelo dos horas.
+put together = montar, formar
+It took me hours to ___ the new wardrobe. | put together
+= Tardé horas en montar el armario nuevo.
+She ___ a great team for the project. | put together
+= Formó un gran equipo para el proyecto.
+put in = instalar; dedicar (esfuerzo, tiempo)
+They're ___ a new kitchen. | putting in
+= Están instalando una cocina nueva.
+She ___ a lot of effort to pass the exam. | put in
+= Se esforzó mucho para aprobar el examen.
+
+# Turn | 1
+## On, off, up, down and around
+turn on = encender
+Can you ___ the light, please? | turn on
+= ¿Puedes encender la luz, por favor?
+He ___ the TV to watch the news. | turned on
+= Encendió la tele para ver las noticias.
+turn off = apagar
+Don't forget to ___ the oven. | turn off
+= No olvides apagar el horno.
+Please ___ your phones during the film. | turn off
+= Por favor, apaguen sus móviles durante la película.
+turn up = subir (el volumen); aparecer, presentarse
+Can you ___ the radio? I love this song. | turn up
+= ¿Puedes subir la radio? Me encanta esta canción.
+He ___ an hour late to the party. | turned up
+= Apareció en la fiesta con una hora de retraso.
+turn down = bajar (el volumen); rechazar
+Please ___ the music, the baby is sleeping. | turn down
+= Por favor, baja la música, que el bebé está durmiendo.
+She ___ the job because the salary was low. | turned down
+= Rechazó el trabajo porque el sueldo era bajo.
+turn around = darse la vuelta
+When I called her name, she ___. | turned around
+= Cuando la llamé, se dio la vuelta.
+___ and look at me. | Turn around
+= Date la vuelta y mírame.
+turn into = convertirse en
+The caterpillar ___ a butterfly. | turned into
+= La oruga se convirtió en una mariposa.
+Water ___ ice at zero degrees. | turns into
+= El agua se convierte en hielo a cero grados.
+
+## Out, back, over, to and in
+turn out = resultar
+The film ___ to be really good. | turned out
+= La película resultó ser muy buena.
+It ___ that she was right. | turned out
+= Resultó que ella tenía razón.
+turn back = dar media vuelta, echarse atrás
+The weather was so bad that we ___. | turned back
+= El tiempo era tan malo que dimos media vuelta.
+It's too late to ___ now. | turn back
+= Ya es demasiado tarde para echarse atrás.
+turn over = dar la vuelta (a algo), pasar (la página)
+___ the page and read the next question. | Turn over
+= Pasa la página y lee la siguiente pregunta.
+___ the steak after three minutes. | Turn over
+= Dale la vuelta al filete pasados tres minutos.
+turn to = recurrir a
+She has nobody to ___ for help. | turn to
+= No tiene a nadie a quien pedir ayuda.
+When I have problems, I ___ my best friend. | turn to
+= Cuando tengo problemas, recurro a mi mejor amigo.
+turn in = irse a la cama; entregar
+I'm tired, I think I'll ___. | turn in
+= Estoy cansado, creo que me voy a la cama.
+Please ___ your homework by Monday. | turn in
+= Por favor, entregad los deberes antes del lunes.
+
+# Give | 1
+## Up, back, away, out, in and off
+give up = dejar (un hábito); rendirse
+My dad ___ smoking ten years ago. | gave up
+= Mi padre dejó de fumar hace diez años.
+Don't ___! You're nearly there. | give up
+= ¡No te rindas! Ya casi lo tienes.
+give back = devolver
+Can you ___ the book I lent you? | give back
+= ¿Puedes devolverme el libro que te presté?
+I'll ___ the money tomorrow. | give back
+= Te devolveré el dinero mañana.
+give away = regalar; desvelar (un secreto)
+She ___ all her old toys to charity. | gave away
+= Regaló todos sus juguetes viejos a una ONG.
+Don't ___ the ending of the film! | give away
+= ¡No cuentes el final de la película!
+give out = repartir
+The teacher ___ the exam papers. | gave out
+= El profesor repartió los exámenes.
+They were ___ free samples at the supermarket. | giving out
+= Estaban repartiendo muestras gratis en el supermercado.
+give in = ceder
+After hours of arguing, he finally ___. | gave in
+= Tras horas discutiendo, por fin cedió.
+Don't ___ to their demands. | give in
+= No cedas a sus exigencias.
+give off = desprender (un olor, calor)
+These flowers ___ a lovely smell. | give off
+= Estas flores desprenden un olor precioso.
+The heater ___ a lot of heat. | gives off
+= La estufa da mucho calor.
+
+// A group whose title has more than one word mixes phrasal verbs of different verbs.
+# More everyday phrasal verbs | 1
+## Morning, meals and clothes
+wake up = despertarse
+I ___ at six every morning. | wake up
+= Me despierto a las seis todas las mañanas.
+The noise ___ the baby. | woke up
+= El ruido despertó al bebé.
+sit down = sentarse
+Please ___. | sit down
+= Siéntese, por favor.
+She ___ next to me. | sat down
+= Se sentó a mi lado.
+stand up = ponerse de pie
+Everybody ___ when the judge came in. | stood up
+= Todos se pusieron de pie cuando entró el juez.
+___ straight! | Stand up
+= ¡Ponte derecho!
+eat out = comer fuera
+We usually ___ on Saturdays. | eat out
+= Solemos comer fuera los sábados.
+Let's ___ tonight. | eat out
+= Cenemos fuera esta noche.
+try on = probarse (ropa)
+Can I ___ these jeans? | try on
+= ¿Me puedo probar estos vaqueros?
+She ___ ten dresses but bought none. | tried on
+= Se probó diez vestidos pero no compró ninguno.
+throw away = tirar (a la basura)
+Don't ___ that box; it's useful. | throw away
+= No tires esa caja; es útil.
+I ___ all my old notes. | threw away
+= Tiré todos mis apuntes viejos.
+dress up = arreglarse; disfrazarse
+We ___ for the wedding. | dressed up
+= Nos arreglamos para la boda.
+The kids ___ as pirates for the party. | dressed up
+= Los niños se disfrazaron de piratas para la fiesta.
+
+## Feelings, speed and surprises
+find out = enterarse de, averiguar
+I ___ the truth yesterday. | found out
+= Me enteré de la verdad ayer.
+Can you ___ what time the film starts? | find out
+= ¿Puedes averiguar a qué hora empieza la peli?
+grow up = crecer, hacerse mayor
+I ___ in a small village. | grew up
+= Crecí en un pueblo pequeño.
+What do you want to be when you ___? | grow up
+= ¿Qué quieres ser de mayor?
+calm down = calmarse
+___! It's not a big problem. | Calm down
+= ¡Cálmate! No es para tanto.
+It took the baby an hour to ___. | calm down
+= El bebé tardó una hora en calmarse.
+cheer up = animarse
+___! Things will get better. | Cheer up
+= ¡Anímate! Las cosas mejorarán.
+She ___ when she saw her friends. | cheered up
+= Se animó al ver a sus amigos.
+hurry up = darse prisa
+___ or we'll miss the train! | Hurry up
+= ¡Date prisa o perderemos el tren!
+Can you ___? I'm waiting. | hurry up
+= ¿Te puedes dar prisa? Estoy esperando.
+slow down = ir más despacio
+___! You're driving too fast. | Slow down
+= ¡Ve más despacio! Conduces demasiado rápido.
+The economy is ___. | slowing down
+= La economía se está desacelerando.
+show up = aparecer, presentarse
+Only five people ___ at the meeting. | showed up
+= Solo se presentaron cinco personas a la reunión.
+He didn't ___ for work today. | show up
+= Hoy no se ha presentado al trabajo.

@@ -1,0 +1,158 @@
+// Tricky spelling. «# Group | Rule or tip shown after each answer», then
+// «Spanish = right spelling | trap», where the trap is a common misspelling.
+
+# Double letters | Some words double a consonant, others don't: you just have to learn them.
+necesario = necessary | neccessary
+alojar = accommodate | acommodate
+dirección = address | adress
+embarazoso = embarrassing | embarassing
+comisión = committee | comittee
+oportunidad = opportunity | oportunity
+cosa (posesión) = possession | posession
+ocurrió = occurred | occured
+recomendar = recommend | reccommend
+mañana = tomorrow | tommorrow
+millonario = millionaire | millionnaire
+profesional = professional | proffesional
+el éxito = success | sucess
+ocasión = occasion | occassion
+acceso = access | acess
+agresivo = aggressive | agresive
+apreciar = appreciate | apreciate
+inmediatamente = immediately | imediately
+colega = colleague | collegue
+diferente = different | diferent
+
+# I before E | «I before E, except after C», but there are exceptions such as «weird» and «seize».
+creer = believe | beleive
+recibir = receive | recieve
+amigo = friend | freind
+recibo = receipt | reciept
+pedazo = piece | peice
+techo = ceiling | cieling
+extraño = weird | wierd
+apoderarse = seize | sieze
+campo = field | feild
+sobrina = niece | neice
+científico = scientific | sceintific
+ciencia = science | sceince
+ambos = either | iether
+vecino = neighbour | nieghbour
+peso = weight | wieght
+ocio = leisure | liesure
+extranjero = foreign | foriegn
+altura = height | hieght
+engañar = deceive | decieve
+logro = achievement | acheivement
+
+# Silent letters | English has many letters you write but don't pronounce.
+cuchillo = knife | nife
+saber = know | no
+rodilla = knee | nee
+escribir = write | rite
+equivocado = wrong | rong
+pulgar = thumb | thum
+tumba = tomb | toom
+deuda = debt | dett
+duda = doubt | dout
+isla = island | iland
+castillo = castle | cassle
+escuchar = listen | lissen
+hablar = talk | tauk
+media (mitad) = half | haf
+honesto = honest | onest
+hora = hour | our
+fantasma = ghost | gost
+miércoles = Wednesday | Wensday
+febrero = February | Febuary
+gobierno = government | goverment
+
+# -able or -ible? | Most words take -able, especially when the root is a full word (accept → acceptable). -ible is less common.
+posible = possible | possable
+responsable = responsible | responsable
+invisible = invisible | invisable
+cómodo = comfortable | comfortible
+disponible = available | availible
+terrible = terrible | terrable
+creíble = believable | believible
+sensato = sensible | sensable
+flexible = flexible | flexable
+probable = probable | probible
+razonable = reasonable | reasonible
+visible = visible | visable
+comestible = edible | edable
+fiable = reliable | relible
+horrible = horrible | horrable
+inevitable = inevitable | inevitible
+
+# -ance or -ence? | There is no simple rule: learn them as you meet them.
+apariencia = appearance | appearence
+existencia = existence | existance
+independencia = independence | independance
+importancia = importance | importence
+diferencia = difference | differance
+distancia = distance | distence
+experiencia = experience | experiance
+tolerancia = tolerance | tolerence
+presencia = presence | presance
+permanente = permanent | permanant
+evidencia = evidence | evidance
+actuación = performance | performence
+seguro (póliza) = insurance | insurence
+conciencia = conscience | concience
+paciencia = patience | patiance
+silencio = silence | silance
+
+# Not like Spanish | These English words look like Spanish ones but are spelt differently.
+personalidad = personality | personallity
+ejemplo = example | exemple
+literatura = literature | litterature
+idioma = language | languaje
+mensaje = message | mesage
+oficial = official | oficial
+comercial = commercial | comercial
+físico = physical | fisical
+fotografía = photography | fotography
+teléfono = telephone | telefone
+filosofía = philosophy | filosophy
+teatro = theatre | teatre
+tema = theme | teme
+comunidad = community | comunity
+recomendación = recommendation | recomendation
+arquitecto = architect | arquitect
+química = chemistry | quemistry
+carácter = character | caracter
+vitamina = vitamin | bitamin
+
+# Tricky vowels | Unstressed vowels sound alike, so they are easy to confuse.
+separar = separate | seperate
+definitivamente = definitely | definately
+calendario = calendar | calender
+gramática = grammar | grammer
+cementerio = cemetery | cemetary
+privilegio = privilege | priviledge
+categoría = category | catagory
+desesperado = desperate | desparate
+mediterráneo = Mediterranean | Mediteranean
+diccionario = dictionary | dictionery
+biblioteca = library | libary
+chocolate = chocolate | choclate
+interesante = interesting | intresting
+negocio = business | buisness
+vegetal = vegetable | vegtable
+temperatura = temperature | temprature
+probablemente = probably | probly
+familiar = familiar | familar
+pronunciación = pronunciation | pronounciation
+argumento = argument | arguement
+
+# British spelling | British English writes -our and -re where American English writes -or and -er: colour, centre. Watch out for these mistakes.
+color = colour | colur
+centro = centre | centr
+favorito = favourite | favourit
+humor = humour | humur
+comportamiento = behaviour | behavour
+honor = honour | honnour
+metro (medida) = metre | metere
+sabor = flavour | flavur
+vecindario = neighbourhood | nieghbourhood
